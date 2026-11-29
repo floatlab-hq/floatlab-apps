@@ -1,0 +1,24 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/PsiTransfer/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: psitransfer
+services:
+    psitransfer:
+        deploy:
+            resources:
+                reservations:
+                    memory: 256M
+        environment:
+            PSITRANSFER_ADMIN_PASS: secret
+        image: psitrax/psitransfer:v2.4.1
+        ports:
+            - protocol: tcp
+              published: "13001"
+              target: "3000"
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-data-de631902d6dc7649
+              target: /data
+              type: bind

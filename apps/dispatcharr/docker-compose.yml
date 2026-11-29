@@ -1,0 +1,25 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/dispatcharr/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: dispatcharr
+services:
+    dispatcharr:
+        deploy:
+            resources:
+                reservations:
+                    memory: 512M
+        environment:
+            CELERY_BROKER_URL: redis://localhost:6379/0
+            DISPATCHARR_ENV: aio
+            DISPATCHARR_LOG_LEVEL: info
+            REDIS_HOST: localhost
+        image: ghcr.io/dispatcharr/dispatcharr:0.29.0
+        ports:
+            - 9191:9191
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-data-de631902d6dc7649
+              target: /data
+              type: bind

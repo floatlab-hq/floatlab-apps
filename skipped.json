@@ -6,35 +6,23 @@
   "apps": [
     {
       "source": "Apps/2FAuth/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.2fauth: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/ActualBudget/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.actualbudget: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.2fauth: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/AdGuardHome/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.adguard-home: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Adminer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.adminer: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.adguard-home: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/AlbyHub/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.albyhub: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.albyhub: unsupported field \"labels\""
     },
     {
       "source": "Apps/Alist/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.alist: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Alist-Sync/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.alist-sync: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.alist: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Anaconda3/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.anaconda3: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.anaconda3: unsupported field \"labels\""
     },
     {
       "source": "Apps/AnythingLLM/docker-compose.yml",
@@ -45,24 +33,16 @@
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
-      "source": "Apps/Audiobookshelf/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.audiobookshelf: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/Autobrr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.autobrr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.autobrr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Bazarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.bazarr: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/BeaverHabitTracker/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.beaverhabittracker: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.bazarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/BentoPDF/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.bentopdf: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.bentopdf: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Blinko/docker-compose.yml",
@@ -70,23 +50,23 @@
     },
     {
       "source": "Apps/Calibre-web/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.calibre-web: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.calibre-web: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/ChatGPT-Next-Web/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.chatgpt-next-web: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.chatgpt-next-web: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/ChatbotUI/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.chatbot-ui: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.chatbot-ui: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/CloudBeaver/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.cloudbeaver: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.cloudbeaver: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Cloudflared/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.cloudflared: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.cloudflared: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Clumoove/docker-compose.yml",
@@ -94,27 +74,19 @@
     },
     {
       "source": "Apps/ConvertX/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.convertx: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.convertx: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/CopyParty/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.copyparty: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Crafty/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.crafty: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.copyparty: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/DDNS-Updater/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ddns-updater: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Databag/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.databag: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.ddns-updater: unsupported field \"hostname\""
     },
     {
       "source": "Apps/Ddns-go/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ddns-go: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.ddns-go: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/DeepSeek-OCR_Nvidia/docker-compose.yml",
@@ -122,11 +94,11 @@
     },
     {
       "source": "Apps/DeepSeekHarness/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.dsh: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.dsh: unsupported field \"labels\""
     },
     {
       "source": "Apps/Deluge/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.deluge: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.deluge: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Dify/docker-compose.yml",
@@ -138,51 +110,47 @@
     },
     {
       "source": "Apps/Downtify/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.downtify: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.downtify: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/DuckDNS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.duckdns: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.duckdns: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Duplicati/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.duplicati: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.duplicati: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/ESPHome/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.esphome: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.esphome: unsupported field \"labels\""
     },
     {
       "source": "Apps/Emby/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.emby: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.emby: unsupported field \"devices\""
     },
     {
       "source": "Apps/Emby_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.emby: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.emby: unsupported field \"devices\""
     },
     {
       "source": "Apps/Embystat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.embystat: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.embystat: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/EmulatorJS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.emulatorjs: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.emulatorjs: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Etherpad/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.etherpad: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Excalidraw/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.excalidraw: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.etherpad: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/FileFlows/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.fileflows: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.fileflows: unsupported field \"devices\""
     },
     {
       "source": "Apps/Filedrop/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.filedrop: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.filedrop: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/Firefly/docker-compose.yml",
@@ -190,39 +158,35 @@
     },
     {
       "source": "Apps/FlareSolverr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.flaresolverr: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/FlowiseAi/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.flowise: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.flaresolverr: unsupported field \"cpu_shares\""
     },
     {
       "source": "Apps/FreshRSS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.freshrss: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.freshrss: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Frigate/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.frigate: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.frigate: unsupported field \"devices\""
     },
     {
       "source": "Apps/Gateway-go/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gateway-go: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.gateway-go: unsupported field \"labels\""
     },
     {
       "source": "Apps/Gitea/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gitea: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.gitea: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Glances/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.glances: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.glances: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Gopeed/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gopeed: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.gopeed: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Grafana/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.grafana: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.grafana: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/HFS/docker-compose.yml",
@@ -230,55 +194,43 @@
     },
     {
       "source": "Apps/Handbrake/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.handbrake: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Hermes/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.hermes: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.handbrake: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/HoloPlay/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.holoplay: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.holoplay: unsupported field \"privileged\""
     },
     {
       "source": "Apps/HomeAssistant/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.homeassistant: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.homeassistant: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Homebridge/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.homebridge: unsupported field \"logging\""
     },
     {
-      "source": "Apps/Hugo/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.hugo: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/Immich/docker-compose.yml",
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
-      "source": "Apps/Index-TTS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.index-tts: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/Index-TTS_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.index-tts-nvidia: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.index-tts-nvidia: deploy.resources: reservations: unsupported field \"devices\""
     },
     {
       "source": "Apps/JDownloader2/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jdownloader2: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.jdownloader2: environment: item 0: variable interpolation is unsupported"
     },
     {
       "source": "Apps/Jackett/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jackett: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.jackett: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Jellyfin/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jellyfin: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.jellyfin: unsupported field \"devices\""
     },
     {
       "source": "Apps/Jellyfin_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jellyfin: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.jellyfin: unsupported field \"devices\""
     },
     {
       "source": "Apps/Jellyseerr/docker-compose.yml",
@@ -286,7 +238,7 @@
     },
     {
       "source": "Apps/Jenkin/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jenkins: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.jenkins: unsupported field \"cpu_shares\""
     },
     {
       "source": "Apps/Karakeep/docker-compose.yml",
@@ -294,15 +246,15 @@
     },
     {
       "source": "Apps/Kavita/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.kavita: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.kavita: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Komga/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.komga: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.komga: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/LLaMA-Factory_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.llama-factory-nvidia: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.llama-factory-nvidia: unsupported field \"stdin_open\""
     },
     {
       "source": "Apps/LabelStudio/docker-compose.yml",
@@ -314,7 +266,7 @@
     },
     {
       "source": "Apps/Lazylibrarian/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lazylibrarian: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.lazylibrarian: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/LibreChat/docker-compose.yml",
@@ -322,11 +274,11 @@
     },
     {
       "source": "Apps/LibreDBStudio/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.libredb-studio: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.libredb-studio: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Lidarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lidarr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.lidarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Linkwarden/docker-compose.yml",
@@ -334,7 +286,7 @@
     },
     {
       "source": "Apps/Logseq/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.logseq: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.logseq: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Lucky/docker-compose.yml",
@@ -342,11 +294,11 @@
     },
     {
       "source": "Apps/LyrionMusicServer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lyrionmusicserver: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.lyrionmusicserver: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/MariaDB/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.mariadb: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.mariadb: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/Maybe/docker-compose.yml",
@@ -354,11 +306,11 @@
     },
     {
       "source": "Apps/Medusa/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.medusa: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.medusa: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Memos/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.memos: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.memos: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/MineOS/docker-compose.yml",
@@ -366,11 +318,11 @@
     },
     {
       "source": "Apps/Mongo/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.mongo: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.mongo: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/MongoDB4/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.mongodb4: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.mongodb4: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/Monica/docker-compose.yml",
@@ -378,19 +330,19 @@
     },
     {
       "source": "Apps/Motioneye/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.motioneye: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.motioneye: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/MySpeed/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.myspeed: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.myspeed: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Mylar3/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.mylar3: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.mylar3: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/N8n/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.n8n: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.n8n: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Nametag/docker-compose.yml",
@@ -398,7 +350,7 @@
     },
     {
       "source": "Apps/Navidrome/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.navidrome: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.navidrome: unsupported field \"labels\""
     },
     {
       "source": "Apps/NetBird/docker-compose.yml",
@@ -414,35 +366,31 @@
     },
     {
       "source": "Apps/Nextcloud/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nextcloud: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.nextcloud: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/NginxProxyManager/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nginxproxymanager: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.nginxproxymanager: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Node-RED/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.node-red: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.node-red: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Nzbget/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nzbget: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.nzbget: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Obsidian/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.obsidian: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Ollama/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ollama: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.obsidian: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Ollama_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ollama: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.ollama: deploy.resources: reservations: unsupported field \"devices\""
     },
     {
       "source": "Apps/Ombi/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ombi: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.ombi: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/OpenClaw/docker-compose.yml",
@@ -450,35 +398,31 @@
     },
     {
       "source": "Apps/OpenHAB/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openhab: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.openhab: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/OpenHands/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openhands: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.openhands: unsupported field \"extra_hosts\""
     },
     {
       "source": "Apps/OpenList/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openlist: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.openlist: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/OpenSpeedTest/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openspeedtest: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.openspeedtest: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/OpenWebUI/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.open-webui-ollama: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.open-webui-ollama: unsupported field \"ipc\""
     },
     {
       "source": "Apps/Overseerr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.overseerr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.overseerr: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/PdfDing/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pdfding: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/Peanut/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.peanut: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.pdfding: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Petio/docker-compose.yml",
@@ -486,7 +430,7 @@
     },
     {
       "source": "Apps/PhotoPrism/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.photoprism: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.photoprism: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Pihole/docker-compose.yml",
@@ -494,19 +438,19 @@
     },
     {
       "source": "Apps/Pinchflat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pinchflat: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.pinchflat: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Plex/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.plex: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.plex: unsupported field \"devices\""
     },
     {
       "source": "Apps/Plex_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.plex: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.plex: unsupported field \"devices\""
     },
     {
       "source": "Apps/PocketBase/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pocketbase: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.pocketbase: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/PodFetch/docker-compose.yml",
@@ -514,11 +458,11 @@
     },
     {
       "source": "Apps/Portainer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.portainer: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.portainer: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/PostgreSQL/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.postgresql: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.postgresql: environment: PGID: variable interpolation is unsupported"
     },
     {
       "source": "Apps/ProjectNOMAD/docker-compose.yml",
@@ -526,15 +470,11 @@
     },
     {
       "source": "Apps/Prowlarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.prowlarr: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/PsiTransfer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.psitransfer: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.prowlarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/PyLoad/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pyload: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.pyload: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Qui/docker-compose.yml",
@@ -542,11 +482,11 @@
     },
     {
       "source": "Apps/RDTClient/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.rdtclient: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.rdtclient: unsupported field \"cpu_shares\""
     },
     {
       "source": "Apps/Radarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.radarr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.radarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/RagFlow/docker-compose.yml",
@@ -554,15 +494,11 @@
     },
     {
       "source": "Apps/Readarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.readarr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.readarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Resilio-sync/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.resilio-sync: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/RetroArch/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.retroarch: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.resilio-sync: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/RomM/docker-compose.yml",
@@ -574,51 +510,47 @@
     },
     {
       "source": "Apps/Sabnzbd/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sabnzbd: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.sabnzbd: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Sickchill/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sickchill: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.sickchill: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Siyuan-Note/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.siyuan-note: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.siyuan-note: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Smokeping/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.smokeping: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.smokeping: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/SnapOtter/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.snapotter: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.snapotter: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Snapdrop/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.snapdrop: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.snapdrop: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Sonarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sonarr: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.sonarr: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/StableDiffusionWebUI/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.icewhale-stable-diffusion-webui: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.icewhale-stable-diffusion-webui: unsupported field \"ipc\""
     },
     {
       "source": "Apps/Stremio/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.stremio: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.stremio: unsupported field \"devices\""
     },
     {
       "source": "Apps/Sure/docker-compose.yml",
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
-      "source": "Apps/SwingMusic/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.swingmusic: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/Syncthing/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.syncthing: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.syncthing: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Tailscale/docker-compose.yml",
@@ -630,31 +562,27 @@
     },
     {
       "source": "Apps/Tautulli/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.tautulli: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.tautulli: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Teable/docker-compose.yml",
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
-      "source": "Apps/Threadfin/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.threadfin: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/Transmission/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.transmission: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.transmission: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Trilium/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.trilium: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.trilium: unsupported field \"labels\""
     },
     {
       "source": "Apps/TurboDiffusion_Nvidia/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.turbodiffusion: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.turbodiffusion: deploy.resources: reservations: unsupported field \"devices\""
     },
     {
       "source": "Apps/Twingate/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.twingate-connector: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.twingate-connector: unsupported field \"cpu_shares\""
     },
     {
       "source": "Apps/Unifi-Network-Application/docker-compose.yml",
@@ -662,35 +590,35 @@
     },
     {
       "source": "Apps/Unifi-controller/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.unifi-controller: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.unifi-controller: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/UploadAssistant/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.upload-assistant: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.upload-assistant: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/UptimeKuma/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.uptimekuma: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.uptimekuma: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/V2rayA/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.v2raya: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.v2raya: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Vaultwarden/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.vaultwarden: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.vaultwarden: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/VirtualMachineManager/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.virt-manager: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.virt-manager: unsupported field \"devices\""
     },
     {
       "source": "Apps/VoceChat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.vocechat: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.vocechat: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/Wallabag/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.wallabag: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.wallabag: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/WeKnora/docker-compose.yml",
@@ -698,7 +626,7 @@
     },
     {
       "source": "Apps/WebDav/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.webdav: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.webdav: unsupported field \"cpu_shares\""
     },
     {
       "source": "Apps/WireGuardEasy/docker-compose.yml",
@@ -709,28 +637,20 @@
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
-      "source": "Apps/dispatcharr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.dispatcharr: unsupported field \"container_name\""
-    },
-    {
       "source": "Apps/llama.cpp/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.llamacpp: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.llamacpp: unsupported field \"devices\""
     },
     {
       "source": "Apps/nzbfast/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nzbfast: unsupported field \"container_name\""
-    },
-    {
-      "source": "Apps/oPodSync/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.opodsync: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.nzbfast: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/playit-agent/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.playit-agent: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.playit-agent: unsupported field \"network_mode\""
     },
     {
       "source": "Apps/qBittorrent/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.qbittorrent: unsupported field \"container_name\""
+      "reason": "incompatible catalog Compose: services.qbittorrent: unsupported field \"network_mode\""
     }
   ]
 }

@@ -1,0 +1,35 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Audiobookshelf/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: audiobookshelf
+services:
+    audiobookshelf:
+        deploy:
+            resources:
+                reservations:
+                    memory: 64M
+        image: ghcr.io/advplyr/audiobookshelf:2.35.0
+        ports:
+            - 13378:80
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-audiobooks-0af1aaead20e9996
+              target: /audiobooks
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-podcasts-76494ebb33ba5269
+              target: /podcasts
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-config-5253042a4f810b4f
+              target: /config
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-metadata-43fc3417dda18865
+              target: /metadata
+              type: bind

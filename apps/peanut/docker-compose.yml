@@ -1,0 +1,24 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Peanut/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: peanut
+services:
+    peanut:
+        deploy:
+            resources:
+                reservations:
+                    memory: 256M
+        environment:
+            WEB_PORT: 8080
+        image: brandawg93/peanut:6.0.0
+        ports:
+            - protocol: tcp
+              published: "8084"
+              target: 8080
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-config-5253042a4f810b4f
+              target: /config
+              type: bind

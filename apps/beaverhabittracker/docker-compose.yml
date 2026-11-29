@@ -1,0 +1,30 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/BeaverHabitTracker/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: beaverhabittracker
+services:
+    beaverhabittracker:
+        deploy:
+            resources:
+                limits:
+                    memory: 128M
+                reservations:
+                    memory: 128M
+        environment:
+            ENABLE_IOS_STANDALONE: true
+            HABITS_STORAGE: USER_DISK
+            INDEX_HABIT_DATE_COLUMNS: 5
+            TRUSTED_LOCAL_EMAIL: your@email.com
+        image: daya0576/beaverhabits:0.9.1
+        ports:
+            - protocol: tcp
+              published: "15580"
+              target: 8080
+        restart: unless-stopped
+        user: 1000:1000
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-catalog-app-3319d1abbebef6e5
+              target: /app/.user
+              type: bind

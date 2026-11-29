@@ -1,0 +1,30 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/FlowiseAi/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: flowiseai
+services:
+    flowise:
+        deploy:
+            resources:
+                reservations:
+                    memory: 256M
+        entrypoint: /bin/sh -c "sleep 3; flowise start"
+        environment:
+            - PORT=3025
+            - DATABASE_PATH=/root/.flowise
+            - APIKEY_PATH=/root/.flowise
+            - SECRETKEY_PATH=/root/.flowise
+            - LOG_PATH=/root/.flowise/logs
+            - BLOB_STORAGE_PATH=/root/.flowise/storage
+            - FLOWISE_USERNAME=casaos
+            - FLOWISE_PASSWORD=casaos
+        image: flowiseai/flowise:3.1.2
+        ports:
+            - 3025:3025
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-catalog-app-3319d1abbebef6e5
+              target: /root/.flowise
+              type: bind

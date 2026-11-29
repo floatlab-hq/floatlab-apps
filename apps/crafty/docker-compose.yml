@@ -1,0 +1,41 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Crafty/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: crafty
+services:
+    crafty:
+        environment:
+            - TZ=Etc/UTC
+        image: registry.gitlab.com/crafty-controller/crafty-4:4.10.4
+        ports:
+            - 8111:8443
+            - 8112:8123
+            - 19132:19132/udp
+            - 25500-25600:25500-25600
+        restart: always
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-backups-c2a4c14e28f9b270
+              target: /crafty/backups
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-logs-49fbd7dda82b2d39
+              target: /crafty/logs
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-servers-ec9a52011f797209
+              target: /crafty/servers
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-config-5e6fdf02d5c46f84
+              target: /crafty/app/config
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-import-69e00b883187f565
+              target: /crafty/import
+              type: bind

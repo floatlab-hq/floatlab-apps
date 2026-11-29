@@ -1,0 +1,21 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/SwingMusic/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: swingmusic
+services:
+    swingmusic:
+        image: ghcr.io/swingmx/swingmusic:v2.1.4
+        ports:
+            - 1970:1970
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-config-5253042a4f810b4f
+              target: /config
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-music-eb222cab70052d40
+              target: /music
+              type: bind

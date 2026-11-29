@@ -1,0 +1,16 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Index-TTS/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: index-tts
+services:
+    index-tts:
+        deploy:
+            resources:
+                reservations:
+                    memory: 12G
+        image: icewhaletech/index-tts:2.0
+        ports:
+            - protocol: tcp
+              published: "17869"
+              target: 7860
+        restart: unless-stopped

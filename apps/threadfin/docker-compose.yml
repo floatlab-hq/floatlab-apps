@@ -1,0 +1,26 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Threadfin/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: threadfin
+services:
+    threadfin:
+        environment:
+            - THREADFIN_BRANCH=main
+            - THREADFIN_DEBUG=0
+        image: fyb3roptik/threadfin:1.2.37
+        ports:
+            - protocol: tcp
+              published: "34400"
+              target: 34400
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-config-5888c0f875bc37b2
+              target: /home/threadfin/conf/data
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-backup-44138b9dd273f3de
+              target: /home/threadfin/conf/backup
+              type: bind

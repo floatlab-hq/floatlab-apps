@@ -1,0 +1,18 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Databag/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: databag
+services:
+    databag:
+        image: balzack/databag:0.1.18
+        ports:
+            - protocol: tcp
+              published: 7000
+              target: 7000
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-data-eb9a6062c29276a7
+              target: /var/lib/databag
+              type: bind

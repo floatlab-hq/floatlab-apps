@@ -5,9 +5,109 @@
   },
   "apps": [
     {
+      "id": "actualbudget",
+      "compose": "apps/actualbudget/docker-compose.yml",
+      "source": "Apps/ActualBudget/docker-compose.yml"
+    },
+    {
+      "id": "adminer",
+      "compose": "apps/adminer/docker-compose.yml",
+      "source": "Apps/Adminer/docker-compose.yml"
+    },
+    {
+      "id": "alist-sync",
+      "compose": "apps/alist-sync/docker-compose.yml",
+      "source": "Apps/Alist-Sync/docker-compose.yml"
+    },
+    {
+      "id": "audiobookshelf",
+      "compose": "apps/audiobookshelf/docker-compose.yml",
+      "source": "Apps/Audiobookshelf/docker-compose.yml"
+    },
+    {
+      "id": "beaverhabittracker",
+      "compose": "apps/beaverhabittracker/docker-compose.yml",
+      "source": "Apps/BeaverHabitTracker/docker-compose.yml"
+    },
+    {
+      "id": "crafty",
+      "compose": "apps/crafty/docker-compose.yml",
+      "source": "Apps/Crafty/docker-compose.yml"
+    },
+    {
+      "id": "databag",
+      "compose": "apps/databag/docker-compose.yml",
+      "source": "Apps/Databag/docker-compose.yml"
+    },
+    {
+      "id": "excalidraw",
+      "compose": "apps/excalidraw/docker-compose.yml",
+      "source": "Apps/Excalidraw/docker-compose.yml"
+    },
+    {
+      "id": "flowiseai",
+      "compose": "apps/flowiseai/docker-compose.yml",
+      "source": "Apps/FlowiseAi/docker-compose.yml"
+    },
+    {
+      "id": "hermes",
+      "compose": "apps/hermes/docker-compose.yml",
+      "source": "Apps/Hermes/docker-compose.yml"
+    },
+    {
+      "id": "hugo",
+      "compose": "apps/hugo/docker-compose.yml",
+      "source": "Apps/Hugo/docker-compose.yml"
+    },
+    {
+      "id": "index-tts",
+      "compose": "apps/index-tts/docker-compose.yml",
+      "source": "Apps/Index-TTS/docker-compose.yml"
+    },
+    {
+      "id": "ollama",
+      "compose": "apps/ollama/docker-compose.yml",
+      "source": "Apps/Ollama/docker-compose.yml"
+    },
+    {
+      "id": "peanut",
+      "compose": "apps/peanut/docker-compose.yml",
+      "source": "Apps/Peanut/docker-compose.yml"
+    },
+    {
       "id": "pingvin-share",
       "compose": "apps/pingvin-share/docker-compose.yml",
       "source": "Apps/Pingvin-Share/docker-compose.yml"
+    },
+    {
+      "id": "psitransfer",
+      "compose": "apps/psitransfer/docker-compose.yml",
+      "source": "Apps/PsiTransfer/docker-compose.yml"
+    },
+    {
+      "id": "retroarch",
+      "compose": "apps/retroarch/docker-compose.yml",
+      "source": "Apps/RetroArch/docker-compose.yml"
+    },
+    {
+      "id": "swingmusic",
+      "compose": "apps/swingmusic/docker-compose.yml",
+      "source": "Apps/SwingMusic/docker-compose.yml"
+    },
+    {
+      "id": "threadfin",
+      "compose": "apps/threadfin/docker-compose.yml",
+      "source": "Apps/Threadfin/docker-compose.yml"
+    },
+    {
+      "id": "dispatcharr",
+      "compose": "apps/dispatcharr/docker-compose.yml",
+      "source": "Apps/dispatcharr/docker-compose.yml"
+    },
+    {
+      "id": "opodsync",
+      "compose": "apps/opodsync/docker-compose.yml",
+      "source": "Apps/oPodSync/docker-compose.yml"
     }
   ]
 }

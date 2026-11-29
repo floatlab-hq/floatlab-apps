@@ -1,0 +1,31 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Hermes/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: hermes
+services:
+    hermes:
+        command:
+            - gateway
+            - run
+        deploy:
+            resources:
+                reservations:
+                    memory: 1G
+        environment:
+            HERMES_DASHBOARD: 1
+            HERMES_DASHBOARD_INSECURE: 1
+        image: nousresearch/hermes-agent:v2026.6.5
+        ports:
+            - protocol: tcp
+              published: "8642"
+              target: 8642
+            - protocol: tcp
+              published: "9119"
+              target: 9119
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-catalog-app-3319d1abbebef6e5
+              target: /opt/data
+              type: bind
