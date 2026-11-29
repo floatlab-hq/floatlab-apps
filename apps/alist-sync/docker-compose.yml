@@ -1,6 +1,6 @@
 # Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
 # Source: Apps/Alist-Sync/docker-compose.yml
-# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
 name: alist-sync
 services:
     alist-sync:
@@ -11,8 +11,72 @@ services:
             - 52441:52441
         restart: unless-stopped
         volumes:
-            - bind:
-                create_host_path: true
-              source: ./vol-data-de631902d6dc7649
-              target: /app/data
-              type: bind
+            - ./alist-sync-data:/app/data
+x-casaos:
+    architectures:
+        - amd64
+        - arm
+        - arm64
+    author: xjxjin
+    category: Productivity
+    description:
+        en_US: |
+            Alist-Sync is a storage synchronization tool based on the Web interface. It can achieve data synchronization and mutual backup among multiple network disks, and also has practical functions such as multi-task management, scheduled synchronization and difference handling.
+        zh_CN: |
+            Alist-Sync 是一款基于 Web 界面的存储同步工具，它能够在多个网盘之间实现数据同步以及相互备份，并且具备多任务管理、定时同步、差异处理等实用功能。
+    developer: xjxjin
+    docs: https://github.com/xjxjin/alist-sync#readme
+    envs:
+        - container: TZ
+          description:
+            en_US: Set the timezone for the alist-sync application.
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/icon.svg
+    id: org.icewhale.alistsync
+    main: alist-sync
+    port_map: "52441"
+    ports:
+        - container: "52441"
+          description:
+            en_US: The port used by alist-sync for its service.
+    release_notes:
+        de_DE: '- v1.1.5 behebt einen Fehler, der auftrat, wenn der reguläre Ausdruck leer war.'
+        el_GR: '- Το v1.1.5 διορθώνει ένα σφάλμα όταν η τυπική έκφραση είναι κενή.'
+        en_GB: '- v1.1.5 fixes an error when the regular expression is empty.'
+        en_US: '- v1.1.5 fixes an error when the regular expression is empty.'
+        fr_FR: '- v1.1.5 corrige une erreur lorsque l''expression régulière est vide.'
+        hr_HR: '- v1.1.5 ispravlja grešku kada je regularni izraz prazan.'
+        it_IT: '- v1.1.5 corregge un errore quando l''espressione regolare è vuota.'
+        ja_JP: '- v1.1.5 は正規表現が空の場合に発生するエラーを修正します。'
+        ko_KR: '- v1.1.5는 정규식이 비어 있을 때 발생하는 오류를 수정합니다.'
+        nb_NO: '- v1.1.5 retter en feil når det regulære uttrykket er tomt.'
+        pt_PT: '- v1.1.5 corrige um erro quando a expressão regular está vazia.'
+        ru_RU: '- v1.1.5 исправляет ошибку, когда регулярное выражение пусто.'
+        sv_SE: '- v1.1.5 fixar ett fel när det reguljära uttrycket är tomt.'
+        tr_TR: '- v1.1.5 normal ifade boş olduğunda oluşan hatayı düzeltir.'
+        zh_CN: '- v1.1.5 修复了正则表达式为空时报错的问题。'
+    repo: https://github.com/xjxjin/alist-sync
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/screenshot-3.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/screenshot-4.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/screenshot-5.png
+    support: https://github.com/xjxjin/alist-sync/issues
+    tagline:
+        en_US: An Alist storage synchronization tool based on the Web interface.
+        zh_CN: 一个基于 Web 界面的 Alist 存储同步工具。
+    thumbnail: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Alist-Sync/thumbnail.png
+    tips:
+        before_install:
+            en_US: The default login password is admin/admin.
+            zh_CN: 默认登录密码 admin/admin。
+    title:
+        en_US: Alist-Sync
+    update_at: "2025-03-15"
+    version: 1.1.5
+    volumes:
+        - container: /app/data
+          description:
+            en_US: Directory where the alist-sync application stores its data.
+            zh_CN: alist-sync 配置目录
+    website: ""

@@ -1,6 +1,6 @@
 # Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
 # Source: Apps/Threadfin/docker-compose.yml
-# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
 name: threadfin
 services:
     threadfin:
@@ -14,13 +14,60 @@ services:
               target: 34400
         restart: unless-stopped
         volumes:
-            - bind:
-                create_host_path: true
-              source: ./vol-config-5888c0f875bc37b2
-              target: /home/threadfin/conf/data
-              type: bind
-            - bind:
-                create_host_path: true
-              source: ./vol-backup-44138b9dd273f3de
-              target: /home/threadfin/conf/backup
-              type: bind
+            - ./threadfin-data:/home/threadfin/conf/data
+            - ./threadfin-backup:/home/threadfin/conf/backup
+        x-casaos:
+            envs:
+                - container: THREADFIN_BRANCH
+                  description:
+                    en_US: 'Set Threadfin git branch [ main, beta, dev ] Default: beta'
+                    zh_CN: '设置Threadfin git分支 [ main, beta, dev ] 默认: beta'
+                - container: THREADFIN_DEBUG
+                  description:
+                    en_US: 'Set Threadfin debug level [ 0-3 ] Default: 0=OFF'
+                    zh_CN: '设置Threadfin调试级别 [ 0-3 ] 默认: 0=关闭'
+            ports:
+                - container: "34400"
+                  description:
+                    en_US: Port to access the application's GUI via the web interface.
+                    zh_CN: 通过Web界面访问应用程序GUI的端口
+            volumes:
+                - container: /home/threadfin/conf/data
+                  description:
+                    en_US: Data
+                    zh_CN: 数据
+                - container: /home/threadfin/conf/backup
+                  description:
+                    en_US: Backup
+                    zh_CN: 备份
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+        - arm
+    author: Fabio Tea
+    category: Media
+    description:
+        en_US: Threadfin is a M3U proxy server for Plex, Emby, Jellyfin and any client and provider which supports the .TS and .M3U8 (HLS) streaming formats.
+        zh_CN: Threadfin是一个M3U代理服务器，适用于Plex、Emby、Jellyfin以及任何支持的客户端和提供商。TS和。M3U8（HLS）流格式。
+    developer: jdownloader
+    docs: https://github.com/Threadfin/Threadfin#readme
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Threadfin/icon.svg
+    id: org.icewhale.threadfin
+    index: /web/
+    main: threadfin
+    port_map: "34400"
+    release_notes: Threadfin 1.2.37 clears XMLTV cache during updates and adds older glibc to the build process.
+    repo: https://github.com/Threadfin/Threadfin
+    scheme: http
+    store_app_id: threadfin
+    support: https://github.com/Threadfin/Threadfin/issues
+    tagline:
+        en_US: M3U proxy server
+        zh_CN: M3U代理服务器
+    title:
+        en_US: Threadfin
+        zh_CN: Threadfin
+    update_at: "2025-09-11"
+    version: 1.2.37
+    website: ""

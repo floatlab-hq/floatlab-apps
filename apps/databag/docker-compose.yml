@@ -1,6 +1,6 @@
 # Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
 # Source: Apps/Databag/docker-compose.yml
-# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
 name: databag
 services:
     databag:
@@ -11,8 +11,44 @@ services:
               target: 7000
         restart: unless-stopped
         volumes:
-            - bind:
-                create_host_path: true
-              source: ./vol-data-eb9a6062c29276a7
-              target: /var/lib/databag
-              type: bind
+            - ./databag-databag:/var/lib/databag
+        x-casaos:
+            ports:
+                - container: "7000"
+                  description:
+                    en_US: rest api port
+                    zh_CN: REST API端口
+            volumes:
+                - container: /var/lib/databag
+                  description:
+                    en_US: database and asset store
+                    zh_CN: 数据库和资源存储
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Pierre Balzack
+    category: Social
+    description:
+        en_US: Databag is a federated chat app for self-hosting that focuses on user privacy and security; the service includes clients for iOS, Android, and browser.
+        zh_CN: Databag是一个自托管的联邦聊天应用，专注于用户隐私和安全；该服务包括iOS、Android和浏览器的客户端。
+    developer: balzack
+    docs: https://github.com/balzack/databag/tree/main/doc
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Databag/icon.svg
+    id: org.icewhale.databag
+    main: databag
+    port_map: "7000"
+    release_notes: ""
+    repo: https://github.com/balzack/databag
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Databag/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Databag/screenshot-2.png
+    support: https://github.com/balzack/databag/discussions
+    tagline:
+        en_US: Messenger for the Decentralized Web
+        zh_CN: 分布式网络的通讯应用
+    title:
+        en_US: Databag
+    update_at: "2025-10-15"
+    version: 0.1.18
+    website: ""

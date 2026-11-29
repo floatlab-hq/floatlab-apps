@@ -1,6 +1,6 @@
 # Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
 # Source: Apps/Crafty/docker-compose.yml
-# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
 name: crafty
 services:
     crafty:
@@ -14,28 +14,226 @@ services:
             - 25500-25600:25500-25600
         restart: always
         volumes:
-            - bind:
-                create_host_path: true
-              source: ./vol-backups-c2a4c14e28f9b270
-              target: /crafty/backups
-              type: bind
-            - bind:
-                create_host_path: true
-              source: ./vol-logs-49fbd7dda82b2d39
-              target: /crafty/logs
-              type: bind
-            - bind:
-                create_host_path: true
-              source: ./vol-servers-ec9a52011f797209
-              target: /crafty/servers
-              type: bind
-            - bind:
-                create_host_path: true
-              source: ./vol-config-5e6fdf02d5c46f84
-              target: /crafty/app/config
-              type: bind
-            - bind:
-                create_host_path: true
-              source: ./vol-import-69e00b883187f565
-              target: /crafty/import
-              type: bind
+            - ./crafty-4-backups:/crafty/backups
+            - ./crafty-4-logs:/crafty/logs
+            - ./crafty-4-servers:/crafty/servers
+            - ./crafty-4-config:/crafty/app/config
+            - ./crafty-4-import:/crafty/import
+        x-casaos:
+            ports:
+                - container: "19132"
+                  description:
+                    en_US: Minecraft Bedrock listening Port (UDP)
+                    zh_CN: Minecraft Bedrock监听端口 (UDP)
+                  protocol: udp
+                - container: "25565"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25566"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25567"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25568"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25569"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25570"
+                  description:
+                    en_US: Minecraft listening Port (TCP)
+                    zh_CN: Minecraft监听端口 (TCP)
+                  protocol: tcp
+                - container: "25565"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+                - container: "25566"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+                - container: "25567"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+                - container: "25568"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+                - container: "25569"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+                - container: "25570"
+                  description:
+                    en_US: Minecraft listening Port (UDP)
+                    zh_CN: Minecraft监听端口 (UDP)
+                  protocol: udp
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Chàra Rose
+    category: Media
+    description:
+        en_US: Crafty is an open source Minecraft control panel built using Tornado and AdminLTE, featuring server scheduling, a interactive console and the ability to run almost any type of Minecraft server
+        es_ES: Crafty es un panel de control de Minecraft de código abierto creado con Tornado y AdminLTE, que incluye programación de servidores, una consola interactiva y la capacidad de ejecutar casi cualquier tipo de servidor de Minecraft.
+        zh_CN: Crafty是一个使用Tornado和AdminLTE构建的开源Minecraft控制面板，具有服务器调度、交互式控制台和运行几乎任何类型的Minecraft服务器的功能。
+    developer: Crafty Team
+    docs: https://docs.craftycontrol.com
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/icon.svg
+    id: org.icewhale.crafty
+    index: /panel
+    main: crafty
+    port_map: "8111"
+    release_notes:
+        de_DE: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        el_GR: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        en_GB: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        en_US: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        fr_FR: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        hr_HR: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        it_IT: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        ja_JP: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        ko_KR: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        nb_NO: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        pt_PT: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        ru_RU: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        sv_SE: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        tr_TR: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+        zh_CN: |-
+            - v4.10.4 fixes servers with registered webhooks failing to start.
+            - This update follows the Crafty v4.10.4 GitLab release.
+    repo: https://gitlab.com/crafty-controller/crafty-4
+    scheme: https
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-3.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-4.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-5.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-6.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/screenshot-7.png
+    support: ""
+    tagline:
+        en_US: Take control of your Minecraft servers.
+        es_ES: Toma el control de tus servidores de Minecraft.
+        zh_CN: 掌控你的Minecraft服务器。
+    tips:
+        before_install:
+            ar_SA: |
+                الحساب الافتراضي
+
+                | اسم المستخدم | كلمة المرور |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            de_DE: |
+                Standardkonto
+                | Benutzername | Passwort |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            en_US: |
+                Default Account
+                | Username | Password |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            es_ES: |
+                Cuenta predeterminada
+                | Nombre de usuario | Contraseña |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            fr_FR: |
+                Compte par défaut
+                | Nom d'utilisateur | Mot de passe |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            hu_HU: |
+                Alapértelmezett fiók
+                | Felhasználónév | Jelszó |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            it_IT: |
+                Account predefinito
+                | Nome utente | Password |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            pl_PL: |
+                Konto domyślne
+                | Nazwa użytkownika | Hasło |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            pt_BR: |
+                Conta padrão
+                | Nome de usuário | Senha |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            ru_RU: |
+                Учетная запись по умолчанию
+                | Имя пользователя | Пароль |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            sv_SE: |
+                Standardkonto
+                | Användarnamn | Lösenord |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            uk_UA: |
+                Обліковий запис за замовчуванням
+                | Ім'я користувача | Пароль |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+            zh_CN: |
+                默认账号
+                | 用户名 | 密码 |
+                |----------|----------|
+                | `admin`    | `app/config/default-creds.txt` |
+    title:
+        en_US: Crafty
+    update_at: "2026-04-20"
+    version: 4.10.4
+    website: https://craftycontrol.com

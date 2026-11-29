@@ -1,0 +1,53 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/VersityGW/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: versitygw
+services:
+    versitygw:
+        environment:
+            ROOT_ACCESS_KEY: admin
+            ROOT_SECRET_KEY: casaos
+            VGW_ADMIN_PORT: :7080
+            VGW_BACKEND: posix
+            VGW_BACKEND_ARG: /data
+            VGW_DISABLE_OTMP: "false"
+            VGW_HEALTH: /_health
+            VGW_IAM_DIR: /config
+            VGW_PORT: :7070
+            VGW_REGION: us-east-1
+            VGW_WEBUI_NO_TLS: "true"
+            VGW_WEBUI_PORT: :7071
+        image: versity/versitygw:latest
+        ports:
+            - 7070:7070
+            - 7071:7071
+            - 7080:7080
+        restart: unless-stopped
+        volumes:
+            - ./versitygw-data:/data
+            - ./versitygw-config:/config
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: 'Puts an S3 API in front of a folder you already have. Point it at a share and every file in it is an S3 object, readable over S3 and over SMB or NFS at the same time - no import, no second copy, no migration. Unlike an object store such as Garage or SeaweedFS, this one brings no storage of its own: your array stays the storage, and the bucket is a directory.'
+    developer: Versity
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/VersityGW/icon.png
+    id: com.junkerderprovinz.versitygw
+    index: /
+    main: versitygw
+    port_map: "7071"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/versitygw/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: 'An S3 API in front of a share you already have: top-level folders become buckets, and every file stays readable over SMB and NFS at the same time.'
+    tips:
+        before_install:
+            en_US: Starts with ROOT_ACCESS_KEY as admin and ROOT_SECRET_KEY as casaos. Change them under Custom Installation before you store real data.
+    title:
+        en_US: VersityGW
+    version: 1.11.0

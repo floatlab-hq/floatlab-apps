@@ -1,6 +1,6 @@
 # Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
 # Source: Apps/dispatcharr/docker-compose.yml
-# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
 name: dispatcharr
 services:
     dispatcharr:
@@ -18,8 +18,41 @@ services:
             - 9191:9191
         restart: unless-stopped
         volumes:
-            - bind:
-                create_host_path: true
-              source: ./vol-data-de631902d6dc7649
-              target: /data
-              type: bind
+            - ./dispatcharr-data:/data
+        x-casaos:
+            ports:
+                - container: "9191"
+                  description:
+                    en_US: Dispatcharr HTTP Port
+                    zh_CN: Dispatcharr HTTP 端口
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: yassinyl
+    category: Media
+    description:
+        en_US: Dispatcharr is an IPTV stream management platform for managing channels, streams, EPG data, VOD, and DVR functionality.
+    developer: Dispatcharr
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Dispatcharr/icon.png
+    id: org.icewhale.dispatcharr
+    main: dispatcharr
+    port_map: "9191"
+    release_notes:
+        en_US: |-
+            - Dispatcharr 0.29.0 is the latest stable release.
+            - IPTV stream management, channel management, EPG, VOD, and DVR functionality.
+    repo: https://github.com/Dispatcharr/Dispatcharr
+    scheme: http
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Dispatcharr/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Dispatcharr/screenshot-2.png
+    support: https://github.com/Dispatcharr/Dispatcharr/issues
+    tagline:
+        en_US: IPTV Stream Management and DVR
+    thumbnail: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Dispatcharr/thumbnail.png
+    title:
+        en_US: Dispatcharr
+    update_at: "2026-08-29"
+    version: 0.29.0
+    website: https://dispatcharr.io

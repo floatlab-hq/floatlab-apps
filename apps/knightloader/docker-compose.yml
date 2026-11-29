@@ -1,0 +1,38 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/KnightLoader/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: knightloader
+services:
+    knightloader:
+        environment:
+            UMASK: "022"
+        image: junkerderprovinz/knightloader:latest
+        ports:
+            - 8749:8749
+        restart: unless-stopped
+        volumes:
+            - ./knightloader-data:/data
+            - ./knightloader-downloads:/data/downloads
+            - ./knightloader-user:/mnt/user
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: A download manager that downloads everything and kneels to nothing.
+    developer: Junker der Provinz
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/KnightLoader/icon.png
+    id: com.junkerderprovinz.knightloader
+    index: /
+    main: knightloader
+    port_map: "8749"
+    repo: https://github.com/junkerderprovinz/knightloader
+    scheme: http
+    support: https://github.com/junkerderprovinz/knightloader/issues
+    tagline:
+        en_US: Self-hosted download manager for hosters, debrid, torrents, Usenet and video, with an Android app and a browser extension.
+    title:
+        en_US: KnightLoader
+    version: 2.9.10

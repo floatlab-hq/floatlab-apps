@@ -1,0 +1,45 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/Euro-Office/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: euro-office
+services:
+    euro-office:
+        environment:
+            JWT_ENABLED: "true"
+            JWT_SECRET: casaos
+            ONLYOFFICE_HTTPS_HSTS_ENABLED: "true"
+            USE_UNAUTHORIZED_STORAGE: "true"
+            WOPI_ENABLED: "true"
+        image: ghcr.io/junkerderprovinz/euro-office:latest
+        ports:
+            - 9900:80
+            - 9943:443
+        restart: unless-stopped
+        volumes:
+            - ./euro-office-data:/var/www/euro-office/Data
+            - ./euro-office-certs:/certs:ro
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: Euro Office Document Server - a sovereign, European document server for browser-based editing of text documents, spreadsheets and presentations. It is a maintained fork of the OnlyOffice Document Server, so it speaks the same WOPI and OnlyOffice APIs and plugs straight into OpenCloud (and Nextcloud/ownCloud). Use it to edit .docx / .xlsx / .pptx and .odt / .ods / .odp files right in your browser, without any desktop office suite.
+    developer: Euro-Office
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/Euro-Office/icon.png
+    id: com.junkerderprovinz.euro-office
+    index: /
+    main: euro-office
+    port_map: "9900"
+    repo: https://github.com/junkerderprovinz/euro-office
+    scheme: http
+    support: https://github.com/junkerderprovinz/euro-office/issues
+    tagline:
+        en_US: Sovereign, OnlyOffice-compatible document server for browser editing of Office and OpenDocument files, wired into OpenCloud over WOPI.
+    tips:
+        before_install:
+            en_US: Starts with JWT_SECRET as casaos. Change it under Custom Installation before you store real data.
+    title:
+        en_US: Euro-Office
+    version: 1.2.2

@@ -1,0 +1,31 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/StandardNotes-WebUI/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: standardnotes-webui
+services:
+    standardnotes-webui:
+        image: standardnotes/web:latest
+        ports:
+            - 3001:80
+        restart: unless-stopped
+x-casaos:
+    architectures:
+        - amd64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: The official Standard Notes web client, self-hosted next to your own sync server for end-to-end encrypted notes in the browser.
+    developer: Standard Notes
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/StandardNotes-WebUI/icon.png
+    id: com.junkerderprovinz.standardnotes-webui
+    index: /
+    main: standardnotes-webui
+    port_map: "3001"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/standardnotes-webui/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: The official Standard Notes web client, self-hosted next to your own sync server for end-to-end encrypted notes in the browser.
+    title:
+        en_US: StandardNotes-WebUI
+    version: 2026.11.23

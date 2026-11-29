@@ -1,0 +1,34 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/TrickWork/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: trickwork
+services:
+    trickwork:
+        environment:
+            PORT: "3210"
+        image: ghcr.io/junkerderprovinz/trickwork:latest
+        ports:
+            - 3210:3210
+        restart: unless-stopped
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: 'TrickWork turns your images into proportional-font-aware ASCII art - a rebuild of the abandoned ASCII Gen 2, with a live interactive preview and TXT/XHTML/RTF/PNG export. Characters are picked by how much visual "ink" they actually cover at your chosen font, not just by brightness, so proportional (non-monospace) fonts render correctly instead of looking stretched or squashed. Nine of ASCII Gen 2''s own original character ramps are built in, weighting mechanic included: repeat a character in the ramp and it claims proportionally more of the brightness range, exactly like the original. Fully stateless - no database, no accounts, nothing to configure beyond the port.'
+    developer: Junker der Provinz
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/TrickWork/icon.png
+    id: com.junkerderprovinz.trickwork
+    index: /
+    main: trickwork
+    port_map: "3210"
+    repo: https://github.com/junkerderprovinz/trickwork
+    scheme: http
+    support: https://github.com/junkerderprovinz/trickwork/issues
+    tagline:
+        en_US: Turns images into proportional-font-aware ASCII art - a rebuild of ASCII Gen 2, picking characters by real ink coverage, not brightness.
+    title:
+        en_US: TrickWork
+    version: 1.8.1

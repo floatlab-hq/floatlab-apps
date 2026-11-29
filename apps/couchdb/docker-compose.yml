@@ -1,0 +1,41 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/couchdb/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: couchdb
+services:
+    couchdb:
+        environment:
+            COUCHDB_PASSWORD: casaos
+            COUCHDB_USER: admin
+        image: couchdb:latest
+        ports:
+            - 5984:5984
+        restart: unless-stopped
+        volumes:
+            - ./couchdb-data:/opt/couchdb/data
+            - ./couchdb-local-d:/opt/couchdb/etc/local.d
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Developer
+    description:
+        en_US: The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x image with data, config and CORS mapped so they survive a recreate or update.
+    developer: Apache Software Foundation
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/couchdb/icon.png
+    id: com.junkerderprovinz.couchdb
+    index: /_utils/
+    main: couchdb
+    port_map: "5984"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/couchdb/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x image with data, config and CORS mapped so they survive a recreate or update.
+    tips:
+        before_install:
+            en_US: Starts with COUCHDB_PASSWORD as casaos. Change it under Custom Installation before you store real data.
+    title:
+        en_US: couchdb
+    version: 3.5.3

@@ -3,111 +3,379 @@
     "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
     "commit": "07178f6d2c2797bd93e4260ba72f3ee972b1041e"
   },
+  "upstreams": [
+    {
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "commit": "07178f6d2c2797bd93e4260ba72f3ee972b1041e"
+    },
+    {
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "commit": "9199982682a0fee9c14746eae7204dbb256300b6"
+    }
+  ],
   "apps": [
     {
       "id": "actualbudget",
       "compose": "apps/actualbudget/docker-compose.yml",
-      "source": "Apps/ActualBudget/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/ActualBudget/docker-compose.yml",
+      "title": "Actual Budget",
+      "tagline": "Privacy-first finance app with envelope budgeting and multi-device sync.",
+      "description": "Actual Budget is a fast, privacy-focused finance management app using local-first envelope budgeting, ensuring full control over data. Its intuitive interface supports offline use, with multi-device sync and optional end-to-end encryption, delivering a secure, efficient financial management experience, ideal for users seeking clear financial oversight.",
+      "category": "Finance",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/ActualBudget/icon.svg"
     },
     {
       "id": "adminer",
       "compose": "apps/adminer/docker-compose.yml",
-      "source": "Apps/Adminer/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Adminer/docker-compose.yml",
+      "title": "Adminer",
+      "tagline": "Database management in a single PHP file",
+      "description": "Adminer (formerly phpMinAdmin) is a full-featured database management tool written in PHP. Conversely to phpMyAdmin, it consist of a single file ready to deploy to the target server. Adminer is available for MySQL, PostgreSQL, SQLite, MS SQL, Oracle, Firebird, SimpleDB, Elasticsearch and MongoDB.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Adminer/icon.svg"
     },
     {
       "id": "alist-sync",
       "compose": "apps/alist-sync/docker-compose.yml",
-      "source": "Apps/Alist-Sync/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Alist-Sync/docker-compose.yml",
+      "title": "Alist-Sync",
+      "tagline": "An Alist storage synchronization tool based on the Web interface.",
+      "description": "Alist-Sync is a storage synchronization tool based on the Web interface. It can achieve data synchronization and mutual backup among multiple network disks, and also has practical functions such as multi-task management, scheduled synchronization and difference handling.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Alist-Sync/icon.svg"
     },
     {
       "id": "audiobookshelf",
       "compose": "apps/audiobookshelf/docker-compose.yml",
-      "source": "Apps/Audiobookshelf/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Audiobookshelf/docker-compose.yml",
+      "title": "Audiobookshelf",
+      "tagline": "Audiobookshelf is a self-hosted audiobook and podcast server.",
+      "description": "Audiobookshelf is a self-hosted media server designed for managing and streaming audiobooks, podcasts, and e-books, offering a secure and flexible solution for personal media libraries. Its lightweight architecture and intuitive Web interface (available as a Progressive Web App, PWA) enable seamless access from any browser, while beta Android and iOS apps support offline listening, catering to privacy-focused media enthusiasts.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Audiobookshelf/icon.svg"
     },
     {
       "id": "beaverhabittracker",
       "compose": "apps/beaverhabittracker/docker-compose.yml",
-      "source": "Apps/BeaverHabitTracker/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/BeaverHabitTracker/docker-compose.yml",
+      "title": "BeaverHabitTracker",
+      "tagline": "A self-hosted, goal-free habit tracking tool.",
+      "description": "Beaver Habit Tracker is a self-hosted habit tracking tool designed for users who want to effortlessly monitor daily behaviors without the stress of goal-setting. Its intuitive Web interface offers a pressure-free tracking experience, ideal for those focused on behavior observation and personal growth.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/BeaverHabitTracker/icon.svg"
     },
     {
       "id": "crafty",
       "compose": "apps/crafty/docker-compose.yml",
-      "source": "Apps/Crafty/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Crafty/docker-compose.yml",
+      "title": "Crafty",
+      "tagline": "Take control of your Minecraft servers.",
+      "description": "Crafty is an open source Minecraft control panel built using Tornado and AdminLTE, featuring server scheduling, a interactive console and the ability to run almost any type of Minecraft server",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Crafty/icon.svg"
     },
     {
       "id": "databag",
       "compose": "apps/databag/docker-compose.yml",
-      "source": "Apps/Databag/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Databag/docker-compose.yml",
+      "title": "Databag",
+      "tagline": "Messenger for the Decentralized Web",
+      "description": "Databag is a federated chat app for self-hosting that focuses on user privacy and security; the service includes clients for iOS, Android, and browser.",
+      "category": "Social",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Databag/icon.svg"
     },
     {
       "id": "excalidraw",
       "compose": "apps/excalidraw/docker-compose.yml",
-      "source": "Apps/Excalidraw/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Excalidraw/docker-compose.yml",
+      "title": "Excalidraw",
+      "tagline": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "description": "Excalidraw is a virtual hand-drawn style whiteboard platform supporting infinite canvas and end-to-end encrypted collaboration. An intuitive interface offers a hand-drawn experience, ideal for brainstorming, design sketches, or educational scenarios, meeting diverse creative needs.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Excalidraw/icon.svg"
     },
     {
       "id": "flowiseai",
       "compose": "apps/flowiseai/docker-compose.yml",
-      "source": "Apps/FlowiseAi/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/FlowiseAi/docker-compose.yml",
+      "title": "Flowise",
+      "tagline": "An open source generative AI development platform for building AI Agents and LLM workflows",
+      "description": "Flowise is a generative AI development platform for building AI agents and LLM workflows. An intuitive interface with a visual editor simplifies complex workflow design, ideal for developers creating diverse AI applications, from chatbots to data processing pipelines.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/FlowiseAi/icon.svg"
     },
     {
       "id": "hermes",
       "compose": "apps/hermes/docker-compose.yml",
-      "source": "Apps/Hermes/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Hermes/docker-compose.yml",
+      "title": "Hermes",
+      "tagline": "A self-improving AI agent with memory, skills, messaging, and a web dashboard.",
+      "description": "Hermes Agent is a self-improving AI agent from Nous Research, designed to be a long-running collaborator rather than a one-off chatbot. Its built-in learning loop combines persistent memory, cross-session recall, and reusable skills so it can keep context and improve recurring workflows over time. With a unified gateway, rich toolsets, and a browser-based dashboard, Hermes fits research, automation, cross-platform communication, and ongoing operational work.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Hermes/icon.svg"
     },
     {
       "id": "hugo",
       "compose": "apps/hugo/docker-compose.yml",
-      "source": "Apps/Hugo/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Hugo/docker-compose.yml",
+      "title": "Hugo",
+      "tagline": "The world's fastest framework for building websites",
+      "description": "Hugo is a high-speed static site generation platform written in Go, optimized for speed and designed for flexibility. Advanced templating system and fast asset pipelines render a complete website in seconds, ideal for creating documentation sites, landing pages, and various project websites.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Hugo/icon.svg"
     },
     {
       "id": "index-tts",
       "compose": "apps/index-tts/docker-compose.yml",
-      "source": "Apps/Index-TTS/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Index-TTS/docker-compose.yml",
+      "title": "Index-TTS",
+      "tagline": "An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System",
+      "description": "IndexTTS2 is an advanced zero-shot text-to-speech model that innovatively achieves complete decoupling of emotional expression and speaker identity. The model supports precise speech duration control and multimodal emotion control, capable of maintaining the target timbre while accurately reproducing the specified emotional intonation.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Index-TTS/icon.svg"
     },
     {
       "id": "ollama",
       "compose": "apps/ollama/docker-compose.yml",
-      "source": "Apps/Ollama/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Ollama/docker-compose.yml",
+      "title": "Ollama",
+      "tagline": "Get up and running with large language models locally",
+      "description": "Ollama is a tool for running large language models locally, designed to help users quickly deploy and manage AI models via a simple command-line interface and server. Its intuitive Web interface and efficient design make it ideal for developers, researchers, and AI enthusiasts working on local hardware.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Ollama/icon.svg"
     },
     {
       "id": "peanut",
       "compose": "apps/peanut/docker-compose.yml",
-      "source": "Apps/Peanut/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Peanut/docker-compose.yml",
+      "title": "PeaNUT",
+      "tagline": "UPS monitoring and power outage notification system",
+      "description": "PeaNUT is a web-based UPS monitoring system specifically designed for monitoring Uninterruptible Power Supplies (UPS). It provides a user-friendly interface for monitoring UPS status, battery life, and power outage notifications to ensure your systems are always protected.",
+      "category": "Home",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Peanut/icon.svg"
     },
     {
       "id": "pingvin-share",
       "compose": "apps/pingvin-share/docker-compose.yml",
-      "source": "Apps/Pingvin-Share/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Pingvin-Share/docker-compose.yml",
+      "title": "Pingvin-Share",
+      "tagline": "Self-hosted file sharing with a modern web interface",
+      "description": "Pingvin-Share is a self-hosted file sharing application compatible with Nextcloud apps, offering a modern and intuitive web interface. It enables users to securely store, organize, and share files without relying on external cloud services. The application supports multiple authentication methods and provides features such as share links, user accounts, and a responsive interface.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Pingvin-Share/icon.svg"
     },
     {
       "id": "psitransfer",
       "compose": "apps/psitransfer/docker-compose.yml",
-      "source": "Apps/PsiTransfer/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PsiTransfer/docker-compose.yml",
+      "title": "PsiTransfer",
+      "tagline": "A simple, open-source file sharing host.",
+      "description": "PsiTransfer is a simple, self-hosted open-source file sharing service that allows you to share files securely and easily without registration.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PsiTransfer/icon.png"
     },
     {
       "id": "retroarch",
       "compose": "apps/retroarch/docker-compose.yml",
-      "source": "Apps/RetroArch/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/RetroArch/docker-compose.yml",
+      "title": "RetroArch",
+      "tagline": "Online retro games emulator",
+      "description": "RetroArch-web is a web-based classic game emulator that enables users to enjoy a wide range of retro games directly in modern browsers. Supporting platforms like GBA, N64, DOS games, and NES (FC), it brings nostalgic gaming to life. Built on the open-source RetroArch project, RetroArch-web delivers robust features, including high-quality graphics rendering, audio processing, input controls, and save/load game progress, ensuring a precise and smooth emulation experience.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/RetroArch/icon.svg"
     },
     {
       "id": "swingmusic",
       "compose": "apps/swingmusic/docker-compose.yml",
-      "source": "Apps/SwingMusic/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/SwingMusic/docker-compose.yml",
+      "title": "Swing Music",
+      "tagline": "Swing Music is a beautifully designed, self-hosted music streaming server. Like a cooler Spotify ... but bring your own music.",
+      "description": "Swing Music is a fast, beautiful, self-hosted music player designed for your local audio files, offering a sleek experience akin to Spotify but powered by your own music library. Simply run the app and access your music collection effortlessly through a web browser.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/SwingMusic/icon.svg"
     },
     {
       "id": "threadfin",
       "compose": "apps/threadfin/docker-compose.yml",
-      "source": "Apps/Threadfin/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Threadfin/docker-compose.yml",
+      "title": "Threadfin",
+      "tagline": "M3U proxy server",
+      "description": "Threadfin is a M3U proxy server for Plex, Emby, Jellyfin and any client and provider which supports the .TS and .M3U8 (HLS) streaming formats.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Threadfin/icon.svg"
     },
     {
       "id": "dispatcharr",
       "compose": "apps/dispatcharr/docker-compose.yml",
-      "source": "Apps/dispatcharr/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/dispatcharr/docker-compose.yml",
+      "title": "Dispatcharr",
+      "tagline": "IPTV Stream Management and DVR",
+      "description": "Dispatcharr is an IPTV stream management platform for managing channels, streams, EPG data, VOD, and DVR functionality.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/dispatcharr/icon.png"
     },
     {
       "id": "opodsync",
       "compose": "apps/opodsync/docker-compose.yml",
-      "source": "Apps/oPodSync/docker-compose.yml"
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/oPodSync/docker-compose.yml",
+      "title": "oPodSync",
+      "tagline": "Podcast synchronization service",
+      "description": "oPodSync is a podcast synchronization service that allows users to sync their podcast subscriptions and listening progress across multiple devices. It provides a server-side solution for managing podcast data and ensures that users can seamlessly switch between their devices.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/oPodSync/icon.svg"
+    },
+    {
+      "id": "castleparcel",
+      "compose": "apps/castleparcel/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/CastleParcel/docker-compose.yml",
+      "title": "CastleParcel",
+      "tagline": "The big-file transfer site you know, on your own server and sealed: encrypted in your browser, with an optional owner sign-in, self-expiring share links, file requests and notes.",
+      "description": "CastleParcel is a self-hosted file sharer for big files, like the transfer site everyone already knows, minus the accounts, the size paywalls and someone else's cloud, and sealed so that not even your own server can read what you send. Open the page, drop a file, set an expiry (plus an optional password or download limit), and share a short link or QR code. Files are end-to-end encrypted in your browser before upload, so the server only stores ciphertext and never sees your files, their names or the key. Uploads are resumable (tus), files sit on a local volume and the metadata lives in a single SQLite file, so there is no separate database and no tracking. Set an owner password if you want the castle to yourself: then only you and the guests who know the upload password can send, with passkeys, two-factor and sign-in services such as Pocket ID on top. Recipients never need an account. The UI comes in 42 languages with light and dark mode, and you can brand it with APP_NAME, APP_LOGO and ACCENT_COLOR. Put it behind a reverse proxy and set BASE_URL so share links use your public domain. CastleParcel used to be called featherdrop. The appdata folder keeps that name, so an existing install keeps its shares and every link still opens.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/CastleParcel/icon.png"
+    },
+    {
+      "id": "euro-office",
+      "compose": "apps/euro-office/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Euro-Office/docker-compose.yml",
+      "title": "Euro-Office",
+      "tagline": "Sovereign, OnlyOffice-compatible document server for browser editing of Office and OpenDocument files, wired into OpenCloud over WOPI.",
+      "description": "Euro Office Document Server - a sovereign, European document server for browser-based editing of text documents, spreadsheets and presentations. It is a maintained fork of the OnlyOffice Document Server, so it speaks the same WOPI and OnlyOffice APIs and plugs straight into OpenCloud (and Nextcloud/ownCloud). Use it to edit .docx / .xlsx / .pptx and .odt / .ods / .odp files right in your browser, without any desktop office suite.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Euro-Office/icon.png"
+    },
+    {
+      "id": "knightloader",
+      "compose": "apps/knightloader/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/KnightLoader/docker-compose.yml",
+      "title": "KnightLoader",
+      "tagline": "Self-hosted download manager for hosters, debrid, torrents, Usenet and video, with an Android app and a browser extension.",
+      "description": "A download manager that downloads everything and kneels to nothing.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/KnightLoader/icon.png"
+    },
+    {
+      "id": "qdrant",
+      "compose": "apps/qdrant/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Qdrant/docker-compose.yml",
+      "title": "Qdrant",
+      "tagline": "The vector database for RAG and semantic search, on the official image with storage and snapshots in appdata and a field for an API key.",
+      "description": "Qdrant is a vector database. It stores embeddings together with a JSON payload and finds the closest matches in milliseconds. RAG pipelines look up their context there, and AI agents keep their long-term memory in it. This is the official qdrant/qdrant image, with the HTTP API and the web dashboard on port 6333 and gRPC on port 6334.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Qdrant/icon.png"
+    },
+    {
+      "id": "rustfs",
+      "compose": "apps/rustfs/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/RustFS/docker-compose.yml",
+      "title": "RustFS",
+      "tagline": "An S3-compatible object store written in Rust. Still a pre-release: every version so far is a release candidate.",
+      "description": "RustFS is an S3-compatible object store written in Rust under the Apache-2.0 licence, one of the alternatives people turned to after MinIO's open edition stopped moving.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/RustFS/icon.png"
+    },
+    {
+      "id": "seafile",
+      "compose": "apps/seafile/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Seafile/docker-compose.yml",
+      "title": "Seafile",
+      "tagline": "The official Seafile server, with its secrets generated on first start and MariaDB, Redis and the notification server built in.",
+      "description": "Seafile is a file sync and share server with desktop and mobile clients, libraries you can encrypt on the client, and built-in wikis.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Seafile/icon.png"
+    },
+    {
+      "id": "seaweedfs",
+      "compose": "apps/seaweedfs/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/SeaweedFS/docker-compose.yml",
+      "title": "SeaweedFS",
+      "tagline": "Fast, S3-API-compatible object store on the official image, the actively-maintained alternative now that MinIO's open edition is done.",
+      "description": "Fast, S3-API-compatible object store on the official image, the actively-maintained alternative now that MinIO's open edition is done.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/SeaweedFS/icon.png"
+    },
+    {
+      "id": "silo",
+      "compose": "apps/silo/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Silo/docker-compose.yml",
+      "title": "Silo",
+      "tagline": "MinIO, still maintained: PGSTY's fork of the open-source server, with the full web console. It reads an existing MinIO data folder as it is.",
+      "description": "MinIO, still maintained: PGSTY's fork of the open-source server, with the full web console. It reads an existing MinIO data folder as it is.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Silo/icon.png"
+    },
+    {
+      "id": "standardnotes-webui",
+      "compose": "apps/standardnotes-webui/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/StandardNotes-WebUI/docker-compose.yml",
+      "title": "StandardNotes-WebUI",
+      "tagline": "The official Standard Notes web client, self-hosted next to your own sync server for end-to-end encrypted notes in the browser.",
+      "description": "The official Standard Notes web client, self-hosted next to your own sync server for end-to-end encrypted notes in the browser.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/StandardNotes-WebUI/icon.png"
+    },
+    {
+      "id": "trickwork",
+      "compose": "apps/trickwork/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/TrickWork/docker-compose.yml",
+      "title": "TrickWork",
+      "tagline": "Turns images into proportional-font-aware ASCII art - a rebuild of ASCII Gen 2, picking characters by real ink coverage, not brightness.",
+      "description": "TrickWork turns your images into proportional-font-aware ASCII art - a rebuild of the abandoned ASCII Gen 2, with a live interactive preview and TXT/XHTML/RTF/PNG export. Characters are picked by how much visual \"ink\" they actually cover at your chosen font, not just by brightness, so proportional (non-monospace) fonts render correctly instead of looking stretched or squashed. Nine of ASCII Gen 2's own original character ramps are built in, weighting mechanic included: repeat a character in the ramp and it claims proportionally more of the brightness range, exactly like the original. Fully stateless - no database, no accounts, nothing to configure beyond the port.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/TrickWork/icon.png"
+    },
+    {
+      "id": "versitygw",
+      "compose": "apps/versitygw/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/VersityGW/docker-compose.yml",
+      "title": "VersityGW",
+      "tagline": "An S3 API in front of a share you already have: top-level folders become buckets, and every file stays readable over SMB and NFS at the same time.",
+      "description": "Puts an S3 API in front of a folder you already have. Point it at a share and every file in it is an S3 object, readable over S3 and over SMB or NFS at the same time - no import, no second copy, no migration. Unlike an object store such as Garage or SeaweedFS, this one brings no storage of its own: your array stays the storage, and the bucket is a directory.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/VersityGW/icon.png"
+    },
+    {
+      "id": "couchdb",
+      "compose": "apps/couchdb/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/couchdb/docker-compose.yml",
+      "title": "couchdb",
+      "tagline": "The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x image with data, config and CORS mapped so they survive a recreate or update.",
+      "description": "The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x image with data, config and CORS mapped so they survive a recreate or update.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/couchdb/icon.png"
     }
   ]
 }

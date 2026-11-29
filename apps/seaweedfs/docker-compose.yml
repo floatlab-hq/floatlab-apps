@@ -1,0 +1,41 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/SeaweedFS/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: seaweedfs
+services:
+    seaweedfs:
+        image: chrislusf/seaweedfs:latest
+        ports:
+            - 8333:8333
+            - 23646:23646
+            - 9333:9333
+            - 8888:8888
+        restart: unless-stopped
+        volumes:
+            - ./seaweedfs-data:/data
+x-casaos:
+    architectures:
+        - "386"
+        - amd64
+        - arm
+        - arm64
+        - ppc64le
+        - s390x
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: Fast, S3-API-compatible object store on the official image, the actively-maintained alternative now that MinIO's open edition is done.
+    developer: Chris Lu
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/SeaweedFS/icon.png
+    id: com.junkerderprovinz.seaweedfs
+    index: /
+    main: seaweedfs
+    port_map: "23646"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/seaweedfs/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: Fast, S3-API-compatible object store on the official image, the actively-maintained alternative now that MinIO's open edition is done.
+    title:
+        en_US: SeaweedFS
+    version: 4.55.0

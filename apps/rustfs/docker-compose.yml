@@ -1,0 +1,44 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/RustFS/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: rustfs
+services:
+    rustfs:
+        environment:
+            RUSTFS_ACCESS_KEY: admin
+            RUSTFS_CONSOLE_CORS_ALLOWED_ORIGINS: '*'
+            RUSTFS_OBS_LOGGER_LEVEL: warn
+            RUSTFS_SECRET_KEY: casaos
+        image: rustfs/rustfs:latest
+        ports:
+            - 9000:9000
+            - 9001:9001
+        restart: unless-stopped
+        user: "0:0"
+        volumes:
+            - ./rustfs-data:/data
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: RustFS is an S3-compatible object store written in Rust under the Apache-2.0 licence, one of the alternatives people turned to after MinIO's open edition stopped moving.
+    developer: RustFS
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/RustFS/icon.png
+    id: com.junkerderprovinz.rustfs
+    index: /
+    main: rustfs
+    port_map: "9001"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/rustfs/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: 'An S3-compatible object store written in Rust. Still a pre-release: every version so far is a release candidate.'
+    tips:
+        before_install:
+            en_US: Starts with RUSTFS_ACCESS_KEY as admin and RUSTFS_SECRET_KEY as casaos. Change them under Custom Installation before you store real data.
+    title:
+        en_US: RustFS
+    version: 1.0.7
