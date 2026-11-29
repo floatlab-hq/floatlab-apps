@@ -1,0 +1,145 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Vaultwarden/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
+name: vaultwarden
+services:
+    vaultwarden:
+        deploy:
+            resources:
+                reservations:
+                    memory: 256M
+        image: vaultwarden/server:1.36.0
+        ports:
+            - protocol: tcp
+              published: "10380"
+              target: 80
+        restart: unless-stopped
+        volumes:
+            - ./server-data:/data
+        x-casaos:
+            ports:
+                - container: "80"
+                  description:
+                    en_US: WebUI HTTP Port
+                    zh_CN: WebUI HTTP 端口
+            volumes:
+                - container: /data
+                  description:
+                    en_US: Vaultwarden data directory.
+                    zh_CN: Vaultwarden 数据目录。
+x-casaos:
+    architectures:
+        - amd64
+        - arm
+        - arm64
+    author: ZimaOS Team
+    category: Productivity
+    description:
+        ar_SA: تنفيذ بديل لواجهة برمجة تطبيقات Bitwarden الخادم بلغة Rust وتوافقه مع عملاء Bitwarden الرئيسيين ، مثالي للتشغيل المستقل حيث قد لا يكون تشغيل الخدمة الرسومية الرسمية الموارد المثالية.
+        de_DE: Alternative Implementierung der Bitwarden-Server-API in Rust und kompatibel mit den Upstream-Bitwarden-Clients *, perfekt für die selbst gehostete Bereitstellung, bei der die Ausführung des offiziellen ressourcenintensiven Dienstes nicht ideal sein könnte.
+        en_US: Alternative implementation of the Bitwarden server API written in Rust and compatible with upstream Bitwarden clients*, perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.
+        es_ES: Implementación alternativa de la API del servidor Bitwarden escrita en Rust y compatible con los clientes Bitwarden superiores *, perfecta para la implementación autohospedada donde la ejecución del servicio oficial pesado en recursos puede no ser ideal.
+        fr_FR: Implémentation alternative de l'API du serveur Bitwarden écrite en Rust et compatible avec les clients Bitwarden supérieurs *, parfaite pour le déploiement auto-hébergé où l'exécution du service officiel lourd en ressources peut ne pas être idéale.
+        hu_HU: Rust nyelven írt Bitwarden szerver API alternatív megvalósítása, amely kompatibilis a felsőbb szintű Bitwarden kliensekkel *, tökéletes önellátó telepítésre, ahol az erőforrásigényes hivatalos szolgáltatás futtatása nem lehet ideális.
+        it_IT: Implementazione alternativa dell'API del server Bitwarden scritta in Rust e compatibile con i client Bitwarden superiori *, perfetta per il rilascio auto ospitato in cui l'esecuzione del servizio ufficiale pesante in termini di risorse potrebbe non essere ideale.
+        pl_PL: Alternatywna implementacja interfejsu API serwera Bitwarden napisana w Rust i kompatybilna z klientami Bitwarden wyższego poziomu *, idealna do samodzielnego wdrażania, w którym uruchamianie oficjalnego ciężkiego serwisu może nie być idealne.
+        pt_BR: Implementação alternativa da API do servidor Bitwarden escrita em Rust e compatível com os clientes Bitwarden superiores *, perfeita para implantação auto-hospedada em que a execução do serviço oficial pesado em recursos pode não ser ideal.
+        ru_RU: Альтернативная реализация API-интерфейса сервера Bitwarden, написанная на Rust и совместимая с клиентами Bitwarden верхнего уровня *, идеально подходит для самостоятельного развертывания, где запуск официального ресурсоемкого сервиса может не быть идеальным.
+        sv_SE: Alternativ implementering av Bitwarden-serverns API skriven i Rust och kompatibel med översta Bitwarden-klienterna *, perfekt för självhärdad drift där körning av den officiella resurskrävande tjänsten kanske inte är idealisk.
+        uk_UA: Альтернативна реалізація API-інтерфейсу сервера Bitwarden, написана на Rust і сумісна з клієнтами Bitwarden вищого рівня *, ідеально підходить для самостійного розгортання, де запуск офіційного ресурсоємкого сервісу може не бути ідеальним.
+        zh_CN: 用 Rust 编写的 Bitwarden 服务器 API 的替代实现，与上游 Bitwarden 客户端兼容，适合自托管部署，其中运行官方资源密集型服务可能不是理想的选择。
+    developer: Daniel García
+    docs: https://github.com/dani-garcia/vaultwarden/wiki
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Vaultwarden/icon.svg
+    id: org.icewhale.vaultwarden
+    index: /
+    main: vaultwarden
+    port_map: "10380"
+    release_notes:
+        de_DE: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        el_GR: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        en_GB: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        en_US: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        fr_FR: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        hr_HR: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        it_IT: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        ja_JP: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        ko_KR: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        nb_NO: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        pt_PT: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        ru_RU: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        sv_SE: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        tr_TR: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+        zh_CN: |-
+            - Vaultwarden 1.36.0 contains security fixes for SSO login CSRF, user and organization enumeration, SSO existing-user binding, SSRF via the icon endpoint, and crate updates.
+            - This release also adds support for item archiving.
+            - The vaultwarden/server:1.36.0 Docker image tag was published on 2026-05-03.
+    repo: https://github.com/dani-garcia/vaultwarden
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Vaultwarden/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Vaultwarden/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Vaultwarden/screenshot-3.png
+    support: https://github.com/dani-garcia/vaultwarden/discussions
+    tagline:
+        ar_SA: خادم Bitwarden مستضافة بنفسها
+        de_DE: Ein selbst gehosteter Bitwarden-Server
+        en_US: A self-hosted Bitwarden server
+        es_ES: Un servidor Bitwarden autohospedado
+        fr_FR: Un serveur Bitwarden auto-hébergé
+        hu_HU: Önellátó Bitwarden szerver
+        it_IT: Un server Bitwarden auto ospitato
+        pl_PL: Serwer Bitwarden autohostowany
+        pt_BR: Um servidor Bitwarden auto-hospedado
+        ru_RU: Самостоятельный сервер Bitwarden
+        sv_SE: En självhärdad Bitwarden-server
+        uk_UA: Самостійний сервер Bitwarden
+        zh_CN: 自托管的 Bitwarden 服务器
+    thumbnail: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Vaultwarden/thumbnail.png
+    tips: {}
+    title:
+        en_US: Vaultwarden
+    update_at: "2026-05-03"
+    version: 1.36.0
+    website: https://vaultwarden.net

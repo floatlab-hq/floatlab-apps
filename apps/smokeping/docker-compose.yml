@@ -1,0 +1,161 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Smokeping/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
+name: smokeping
+services:
+    smokeping:
+        deploy:
+            resources:
+                reservations:
+                    memory: 64M
+        environment:
+            PGID: "1000"
+            PUID: "1000"
+            TZ: Europe/London
+        image: linuxserver/smokeping:2.9.0
+        ports:
+            - protocol: tcp
+              published: "10280"
+              target: 80
+        restart: unless-stopped
+        volumes:
+            - ./smokeping-config:/config
+            - ./smokeping-data:/data
+        x-casaos:
+            envs:
+                - container: PUID
+                  description:
+                    en_US: ""
+                - container: PGID
+                  description:
+                    en_US: ""
+                - container: TZ
+                  description:
+                    en_US: ""
+            ports:
+                - container: "80"
+                  description:
+                    en_US: ""
+            volumes:
+                - container: /config
+                  description:
+                    en_US: ""
+                - container: /data
+                  description:
+                    en_US: ""
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: ZimaOS Team
+    category: Networking
+    description:
+        ar_SA: يبقي تتبع تأخير شبكتك.
+        de_DE: hält die Verfolgung Ihrer Netzwerklatenz.
+        en_US: keeps track of your network latency.
+        es_ES: mantiene un registro de su latencia de red.
+        fr_FR: garde une trace de votre latence réseau.
+        hu_HU: nyomon követi a hálózati késleltetését.
+        it_IT: tiene traccia della latenza della rete.
+        pl_PL: śledzi opóźnienia sieci.
+        pt_BR: mantém um registro de sua latência de rede.
+        ru_RU: отслеживает задержку сети.
+        sv_SE: håller reda på din nätverkslatens.
+        uk_UA: відстежує затримку мережі.
+        zh_CN: 用于跟踪您的网络延迟。
+    developer: Lazylibrarian Team
+    docs: https://oss.oetiker.ch/smokeping/doc/
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/icon.svg
+    id: org.icewhale.smokeping
+    main: smokeping
+    port_map: "10280"
+    release_notes:
+        de_DE: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        el_GR: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        en_GB: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        en_US: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        fr_FR: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        hr_HR: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        it_IT: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        ja_JP: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        ko_KR: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        nb_NO: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        pt_PT: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        ru_RU: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        sv_SE: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        tr_TR: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+        zh_CN: |-
+            - SmokePing 2.9.0 improves SSH probe configuration, OpenSSH and IPv6 handling, autorefresh controls, responsive images, and literal target search.
+            - The release improves InfluxDB compatibility, slave update directory creation, dark template color handling, graph borders, and base page navigation/favicon.
+            - Fixes include curl feature checks, SSH plugin compatibility with OpenSSH 9.8, and autorefresh toggling errors.
+    repo: https://github.com/oetiker/SmokePing
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/screenshot-3.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/screenshot-4.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/screenshot-5.png
+    support: https://github.com/oetiker/SmokePing/issues
+    tagline:
+        ar_SA: أداة مراقبة أداء الشبكة مفتوحة المصدر مجانًا
+        de_DE: Kostenlose Open-Source-Netzwerkleistungsüberwachungswerkzeug
+        en_US: Free open source network performance monitoring tool
+        es_ES: Herramienta de monitoreo de rendimiento de red de código abierto gratuita
+        fr_FR: Outil de surveillance de la performance réseau open source gratuit
+        hu_HU: Ingyenes nyílt forráskódú hálózati teljesítményfigyelő eszköz
+        it_IT: Strumento di monitoraggio delle prestazioni di rete open source gratuito
+        pl_PL: Darmowe narzędzie do monitorowania wydajności sieci otwartego kodu źródłowego
+        pt_BR: Ferramenta de monitoramento de desempenho de rede de código aberto gratuita
+        ru_RU: Бесплатный инструмент мониторинга производительности сети с открытым исходным кодом
+        sv_SE: Gratis öppen källkodsnätverksprestandamonteringsverktyg
+        uk_UA: Безкоштовний інструмент моніторингу продуктивності мережі з відкритим вихідним кодом
+        zh_CN: 免费开源的网络性能监控工具
+    thumbnail: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Smokeping/thumbnail.png
+    tips: {}
+    title:
+        en_US: Smokeping
+    update_at: "2026-05-26"
+    version: 2.9.0
+    website: https://oss.oetiker.ch/smokeping/

@@ -16,23 +16,8 @@
   "apps": [
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/2FAuth/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.2fauth: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/AdGuardHome/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.adguard-home: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/AlbyHub/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.albyhub: unsupported field \"labels\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Alist/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.alist: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -52,17 +37,12 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Autobrr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.autobrr: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Bazarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.bazarr: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.autobrr: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/BentoPDF/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.bentopdf: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.bentopdf: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -72,22 +52,22 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Calibre-web/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.calibre-web: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.calibre-web: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/ChatGPT-Next-Web/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.chatgpt-next-web: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.chatgpt-next-web: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/ChatbotUI/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.chatbot-ui: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.chatbot-ui: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/CloudBeaver/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.cloudbeaver: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.cloudbeaver: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -101,23 +81,13 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/ConvertX/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.convertx: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/CopyParty/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.copyparty: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.copyparty: unsupported field \"stdin_open\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/DDNS-Updater/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.ddns-updater: unsupported field \"hostname\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Ddns-go/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ddns-go: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -132,7 +102,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Deluge/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.deluge: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.deluge: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -156,11 +126,6 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Duplicati/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.duplicati: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/ESPHome/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.esphome: unsupported field \"labels\""
     },
@@ -176,18 +141,8 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Embystat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.embystat: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/EmulatorJS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.emulatorjs: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Etherpad/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.etherpad: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.emulatorjs: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -211,11 +166,6 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/FreshRSS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.freshrss: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Frigate/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.frigate: unsupported field \"devices\""
     },
@@ -226,33 +176,18 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Gitea/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gitea: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Glances/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.glances.volumes[0]: Docker socket mounts are unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Gopeed/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gopeed: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Grafana/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.grafana: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/HFS/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.hfs: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.gopeed: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Handbrake/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.handbrake: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.handbrake: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -286,11 +221,6 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Jackett/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jackett: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Jellyfin/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.jellyfin: unsupported field \"devices\""
     },
@@ -317,12 +247,12 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Kavita/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.kavita: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.kavita: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Komga/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.komga: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.komga: volumes[2]: system and socket bind sources are unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -332,7 +262,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/LabelStudio/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.label-studio: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.label-studio: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -342,7 +272,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Lazylibrarian/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lazylibrarian: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.lazylibrarian: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -352,12 +282,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/LibreDBStudio/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.libredb-studio: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Lidarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lidarr: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.libredb-studio: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -367,7 +292,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Logseq/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.logseq: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.logseq: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -377,7 +302,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/LyrionMusicServer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lyrionmusicserver: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.lyrionmusicserver: volumes[3]: system and socket bind sources are unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -392,12 +317,12 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Medusa/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.medusa: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.medusa: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Memos/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.memos: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.memos: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -422,22 +347,22 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Motioneye/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.motioneye: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.motioneye: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/MySpeed/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.myspeed: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.myspeed: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Mylar3/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.mylar3: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.mylar3: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/N8n/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.n8n: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.n8n: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -466,38 +391,18 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Nextcloud/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nextcloud: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/NginxProxyManager/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nginxproxymanager: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Node-RED/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.node-red: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Nzbget/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nzbget: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Obsidian/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.obsidian: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.obsidian: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Ollama_Nvidia/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.ollama: deploy.resources: reservations: unsupported field \"devices\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Ombi/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.ombi: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -516,16 +421,6 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/OpenList/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openlist: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/OpenSpeedTest/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.openspeedtest: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/OpenWebUI/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.open-webui-ollama: unsupported field \"ipc\""
     },
@@ -536,18 +431,13 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/PdfDing/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pdfding: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Petio/docker-compose.yml",
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/PhotoPrism/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.photoprism: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.photoprism: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -557,7 +447,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Pinchflat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pinchflat: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.pinchflat: environment: item 0: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -568,16 +458,6 @@
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Plex_Nvidia/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.plex: unsupported field \"devices\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/PocketBase/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pocketbase: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/PodFetch/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.podfetch: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -596,13 +476,8 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Prowlarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.prowlarr: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/PyLoad/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pyload: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.pyload: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -617,7 +492,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Radarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.radarr: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.radarr: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -627,12 +502,12 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Readarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.readarr: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.readarr: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Resilio-sync/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.resilio-sync: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.resilio-sync: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -647,37 +522,17 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Sabnzbd/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sabnzbd: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Sickchill/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sickchill: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Siyuan-Note/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.siyuan-note: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Smokeping/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.smokeping: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/SnapOtter/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.snapotter: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: compose: conflicting options for shared mount sabnzbd-incomplete-downloads"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Snapdrop/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.snapdrop: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.snapdrop: unsupported field \"privileged\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Sonarr/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.sonarr: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.sonarr: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -697,7 +552,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Syncthing/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.syncthing: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.syncthing: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -711,18 +566,8 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Tautulli/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.tautulli: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/Teable/docker-compose.yml",
       "reason": "incompatible catalog Compose: unsupported field \"networks\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Transmission/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.transmission: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -746,28 +591,13 @@
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Unifi-controller/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.unifi-controller: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/UploadAssistant/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.upload-assistant: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/UptimeKuma/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.uptimekuma: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.upload-assistant: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/V2rayA/docker-compose.yml",
       "reason": "incompatible catalog Compose: services.v2raya: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Vaultwarden/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.vaultwarden: unsupported field \"network_mode\""
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -777,12 +607,7 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/VoceChat/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.vocechat: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/Wallabag/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.wallabag: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.vocechat: environment: TZ: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -812,17 +637,12 @@
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/nzbfast/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.nzbfast: unsupported field \"network_mode\""
-    },
-    {
-      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
-      "source": "Apps/playit-agent/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.playit-agent: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.nzbfast: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
       "source": "Apps/qBittorrent/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.qbittorrent: unsupported field \"network_mode\""
+      "reason": "incompatible catalog Compose: services.qbittorrent: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",

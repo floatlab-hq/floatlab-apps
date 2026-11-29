@@ -1,0 +1,84 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/PodFetch/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
+name: podfetch
+services:
+    podfetch:
+        environment:
+            BASIC_AUTH: "false"
+            DATABASE_URL: sqlite:///app/db/podcast.db
+            GPODDER_INTEGRATION_ENABLED: "false"
+            POLLING_INTERVAL: "300"
+        image: samuel19982/podfetch:v5.2.3
+        ports:
+            - protocol: tcp
+              published: "8000"
+              target: 8000
+        restart: unless-stopped
+        volumes:
+            - ./podfetch-podcasts:/app/podcasts
+            - ./podfetch-db:/app/db
+        x-casaos:
+            envs:
+                - container: DATABASE_URL
+                  description:
+                    en_US: SQLite database location (or a PostgreSQL connection string)
+                - container: POLLING_INTERVAL
+                  description:
+                    en_US: Minutes between checks for new episodes
+                - container: BASIC_AUTH
+                  description:
+                    en_US: Set to true to enable login (required for GPodder sync); also set USERNAME and PASSWORD
+                - container: GPODDER_INTEGRATION_ENABLED
+                  description:
+                    en_US: Set to true to enable the GPodder-compatible sync API for apps like AntennaPod
+            ports:
+                - container: "8000"
+                  description:
+                    en_US: Web UI port
+            volumes:
+                - container: /app/podcasts
+                  description:
+                    en_US: Downloaded podcast episodes
+                - container: /app/db
+                  description:
+                    en_US: SQLite database
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: SamTV12345
+    category: Media
+    description:
+        en_US: |
+            PodFetch is a sleek and efficient self-hosted podcast manager written in Rust. It automatically downloads new episodes of your favorite podcasts on a configurable interval and lets you listen to them from a clean, fast web UI on any device.
+
+            Its standout feature is a GPodder-compatible sync API: keep using mobile podcast apps like AntennaPod while subscriptions, episode actions, and playback positions stay in sync with your server. PodFetch also supports multi-user setups with invites and roles, playlists, favorites, OPML import and export, podcast search via iTunes or Podcast Index, and optional OIDC or basic authentication.
+    developer: SamTV12345
+    docs: https://samtv12345.github.io/PodFetch/
+    icon: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/PodFetch/icon.png
+    id: io.github.samtv12345.podfetch
+    index: /
+    main: podfetch
+    port_map: "8000"
+    release_notes:
+        en_US: |-
+            - Adds Podcasting 2.0 transcript support and episode range downloads.
+            - Improves aggregated RSS items with real links and source-podcast tags.
+            - Fixes IME text input, English localization, and configured cover filenames during downloads and rescans.
+    repo: https://github.com/SamTV12345/PodFetch
+    scheme: http
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/PodFetch/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/PodFetch/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/PodFetch/screenshot-3.png
+    support: https://github.com/SamTV12345/PodFetch/issues
+    tagline:
+        en_US: Sleek podcast downloader with GPodder sync
+    thumbnail: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/PodFetch/thumbnail.png
+    tips: {}
+    title:
+        en_US: PodFetch
+    update_at: "2026-09-03"
+    version: 5.2.3
+    website: https://samtv12345.github.io/PodFetch/

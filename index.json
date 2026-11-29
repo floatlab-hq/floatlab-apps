@@ -15,6 +15,17 @@
   ],
   "apps": [
     {
+      "id": "2fauth",
+      "compose": "apps/2fauth/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/2FAuth/docker-compose.yml",
+      "title": "2FAuth",
+      "tagline": "A web app to manage your Two-Factor Authentication (2FA) accounts and generate their security codes",
+      "description": "2FAuth is a web based self-hosted alternative to One Time Passcode (OTP) generators like Google Authenticator, designed for both mobile and desktop.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/2FAuth/icon.svg"
+    },
+    {
       "id": "actualbudget",
       "compose": "apps/actualbudget/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -24,6 +35,17 @@
       "description": "Actual Budget is a fast, privacy-focused finance management app using local-first envelope budgeting, ensuring full control over data. Its intuitive interface supports offline use, with multi-device sync and optional end-to-end encryption, delivering a secure, efficient financial management experience, ideal for users seeking clear financial oversight.",
       "category": "Finance",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/ActualBudget/icon.svg"
+    },
+    {
+      "id": "adguardhome",
+      "compose": "apps/adguardhome/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/AdGuardHome/docker-compose.yml",
+      "title": "AdGuard Home",
+      "tagline": "Network-wide ad and tracker blocking",
+      "description": "Difference from Traditional Ad Blockers. Unlike traditional ad-blocking plugins that work only on individual devices, AdGuard Home offers a network-wide solution. By setting it up, you can block ads and trackers across all your home devices without needing to install any additional software on each device. This means comprehensive protection with minimal effort.",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/AdGuardHome/icon.svg"
     },
     {
       "id": "adminer",
@@ -48,6 +70,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Alist-Sync/icon.svg"
     },
     {
+      "id": "alist",
+      "compose": "apps/alist/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Alist/docker-compose.yml",
+      "title": "Alist",
+      "tagline": "Mount your cloud drive on your home NAS",
+      "description": "Alist transforms how you manage and access your files at home, whether on your TV, phone, or any other device. Unlike traditional cloud storage, Alist offers a unified experience across multiple platforms, making it a breeze to keep your media and documents at your fingertips.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Alist/icon.svg"
+    },
+    {
       "id": "audiobookshelf",
       "compose": "apps/audiobookshelf/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -59,6 +92,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Audiobookshelf/icon.svg"
     },
     {
+      "id": "bazarr",
+      "compose": "apps/bazarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Bazarr/docker-compose.yml",
+      "title": "Bazarr",
+      "tagline": "Letter generators for Sonarr and Radarr",
+      "description": "Bazarr is a companion application to Sonarr and Radarr. It can manage and download subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Bazarr/icon.svg"
+    },
+    {
       "id": "beaverhabittracker",
       "compose": "apps/beaverhabittracker/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -68,6 +112,17 @@
       "description": "Beaver Habit Tracker is a self-hosted habit tracking tool designed for users who want to effortlessly monitor daily behaviors without the stress of goal-setting. Its intuitive Web interface offers a pressure-free tracking experience, ideal for those focused on behavior observation and personal growth.",
       "category": "Productivity",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/BeaverHabitTracker/icon.svg"
+    },
+    {
+      "id": "convertx",
+      "compose": "apps/convertx/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/ConvertX/docker-compose.yml",
+      "title": "ConvertX",
+      "tagline": "A versatile file conversion tool that supports multiple formats.",
+      "description": "ConvertX is a self-hosted file conversion service that allows users to convert files between different formats through an intuitive web interface. It supports a wide range of file types including documents, images, videos, and audio files, making it a comprehensive solution for all your file conversion needs.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/ConvertX/icon.svg"
     },
     {
       "id": "crafty",
@@ -92,6 +147,50 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Databag/icon.svg"
     },
     {
+      "id": "ddns-go",
+      "compose": "apps/ddns-go/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Ddns-go/docker-compose.yml",
+      "title": "ddns-go",
+      "tagline": "Simple and easy to use DDNS",
+      "description": "A simple and easy-to-use DDNS tool. Automatically updates domain name resolution to your public IP (supports Alibaba Cloud, Tencent Cloud, Dnspod, Cloudflare, Callback, Huawei Cloud, Baidu Cloud, Porkbun, GoDaddy, and Google Domain).",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Ddns-go/icon.svg"
+    },
+    {
+      "id": "duplicati",
+      "compose": "apps/duplicati/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Duplicati/docker-compose.yml",
+      "title": "Duplicati",
+      "tagline": "Store securely encrypted backups in the cloud!",
+      "description": "Duplicati is a free, open source, backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Duplicati/icon.svg"
+    },
+    {
+      "id": "embystat",
+      "compose": "apps/embystat/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Embystat/docker-compose.yml",
+      "title": "Embystat",
+      "tagline": "Calculate all kinds of statistics from your (local) Emby or Jellyfin server",
+      "description": "EmbyStat is a personal web server that can calculate all kinds of statistics from your (local) Emby or Jellyfin server. Just install this on your server and let him calculate all kinds of fun stuff. This project is still in Alpha phase, but feel free to pull in on your computer and test it out yourself. When the time is right I will host a full informational website/release for common platforms and Wiki pages.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Embystat/icon.svg"
+    },
+    {
+      "id": "etherpad",
+      "compose": "apps/etherpad/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Etherpad/docker-compose.yml",
+      "title": "Etherpad",
+      "tagline": "Real-time collaborative document editor",
+      "description": "Etherpad is a real-time collaborative document editor where multiple people can edit the same pad simultaneously, with every change synchronized instantly and colour-coded per author. Self-hosted, open source, and fully under your control, it is perfect for meeting notes, brainstorming, shared writing, and lightweight knowledge capture. It ships with a built-in admin panel, a plugin ecosystem of 250+ add-ons, native DOCX/PDF/Markdown import \u0026 export, and multi-architecture container support (amd64 + arm64).",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Etherpad/icon.svg"
+    },
+    {
       "id": "excalidraw",
       "compose": "apps/excalidraw/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -112,6 +211,49 @@
       "description": "Flowise is a generative AI development platform for building AI agents and LLM workflows. An intuitive interface with a visual editor simplifies complex workflow design, ideal for developers creating diverse AI applications, from chatbots to data processing pipelines.",
       "category": "AI",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/FlowiseAi/icon.svg"
+    },
+    {
+      "id": "freshrss",
+      "compose": "apps/freshrss/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/FreshRSS/docker-compose.yml",
+      "title": "FreshRSS",
+      "tagline": "A free, self-hostable news aggregator…",
+      "description": "FreshRSS is a self-hosted RSS and Atom feed aggregator. It is lightweight, easy to work with, powerful, and customizable.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/FreshRSS/icon.svg"
+    },
+    {
+      "id": "gitea",
+      "compose": "apps/gitea/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Gitea/docker-compose.yml",
+      "title": "Gitea",
+      "tagline": "Self-hosted software development service",
+      "description": "Gitea is a painless self-hosted all-in-one software development service, it includes Git hosting, code review, team collaboration, package registry and CI/CD. It is similar to GitHub, Bitbucket and GitLab.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Gitea/icon.svg"
+    },
+    {
+      "id": "grafana",
+      "compose": "apps/grafana/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Grafana/docker-compose.yml",
+      "title": "Grafana",
+      "tagline": "Grafana is a complete observability stack that allows you to monitor and analyze metrics, logs and traces. It allows you to query, visualize, alert on and understand your data no matter where it is stored.",
+      "description": "Grafana open source is open source visualization and analytics software.Visualizations: Fast and flexible client side graphs with a multitude of options. Panel plugins offer many different ways to visualize metrics and logs. Dynamic Dashboards: Create dynamic \u0026 reusable dashboards with template variables that appear as dropdowns at the top of the dashboard. Explore Metrics: Explore your data through ad-hoc queries and dynamic drilldown. Split view and compare different time ranges, queries and data sources side by side. Explore Logs: Experience the magic of switching from metrics to logs with preserved label filters. Quickly search through all your logs or streaming them live. Alerting: Visually define alert rules for your most important metrics. Grafana will continuously evaluate and send notifications to systems like Slack, PagerDuty, VictorOps, OpsGenie. Mixed Data Sources: Mix different data sources in the same graph! You can specify a data source on a per-query basis. This works for even custom datasources.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Grafana/icon.svg"
+    },
+    {
+      "id": "hfs",
+      "compose": "apps/hfs/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/HFS/docker-compose.yml",
+      "title": "HFS",
+      "tagline": "Share files through your browser",
+      "description": "HFS is an HTTP file server with uploads, downloads, user accounts, permissions, a virtual file system and plugins. Manage it through the Admin panel and share files with users through the web interface. This installation starts with a dedicated empty shared folder. To share an existing folder, change the host path of the /shares volume in app settings.",
+      "category": "Productivity"
     },
     {
       "id": "hermes",
@@ -147,6 +289,61 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Index-TTS/icon.svg"
     },
     {
+      "id": "jackett",
+      "compose": "apps/jackett/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Jackett/docker-compose.yml",
+      "title": "Jackett",
+      "tagline": "Jackett works as a proxy server",
+      "description": "it translates queries from apps (Sonarr, Radarr, SickRage, CouchPotato, Mylar3, Lidarr, DuckieTV, qBittorrent, Nefarious etc.) into tracker-site-specific http queries, parses the html or json response, and then sends results back to the requesting software. This allows for getting recent uploads (like RSS) and performing searches. Jackett is a single repository of maintained indexer scraping \u0026 translation logic - removing the burden from other apps.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Jackett/icon.svg"
+    },
+    {
+      "id": "lidarr",
+      "compose": "apps/lidarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Lidarr/docker-compose.yml",
+      "title": "Lidarr",
+      "tagline": "Music collection manager for Usenet and BitTorrent users",
+      "description": "Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new albums from your favorite artists and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Lidarr/icon.svg"
+    },
+    {
+      "id": "nextcloud",
+      "compose": "apps/nextcloud/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Nextcloud/docker-compose.yml",
+      "title": "Nextcloud",
+      "tagline": "Content collaboration platform",
+      "description": "Discover the ultimate solution for remote collaboration with Nextcloud. Unlike traditional office software, Nextcloud seamlessly integrates files, communication, and productivity tools into one platform, enhancing teamwork and streamlining your workflow. Say goodbye to the limitations of conventional tools and embrace a new era of collaboration.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Nextcloud/icon.svg"
+    },
+    {
+      "id": "nginxproxymanager",
+      "compose": "apps/nginxproxymanager/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/NginxProxyManager/docker-compose.yml",
+      "title": "Nginx Proxy Manager",
+      "tagline": "Managing Nginx proxy hosts with a simple, powerful interface.",
+      "description": "Nginx Proxy Manager is a simple, powerful tool to help you host multiple websites on a single server.",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/NginxProxyManager/icon.svg"
+    },
+    {
+      "id": "nzbget",
+      "compose": "apps/nzbget/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Nzbget/docker-compose.yml",
+      "title": "Nzbget",
+      "tagline": "Efficient Usenet downloader",
+      "description": "NZBGet can run on almost any device - classic PC, NAS, media player, SAT-receiver, WLAN-router, etc. The download area provides precompiled binaries for Windows, macOS, Linux (compatible with many CPUs and platform variants), FreeBSD and Android. For other platforms the program can be compiled from sources.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Nzbget/icon.svg"
+    },
+    {
       "id": "ollama",
       "compose": "apps/ollama/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -156,6 +353,50 @@
       "description": "Ollama is a tool for running large language models locally, designed to help users quickly deploy and manage AI models via a simple command-line interface and server. Its intuitive Web interface and efficient design make it ideal for developers, researchers, and AI enthusiasts working on local hardware.",
       "category": "AI",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Ollama/icon.svg"
+    },
+    {
+      "id": "ombi",
+      "compose": "apps/ombi/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Ombi/docker-compose.yml",
+      "title": "Ombi",
+      "tagline": "Friendly media request tool, automatically syncs with your media servers!",
+      "description": "Ombi is a self-hosted web application that automatically gives your shared Plex or Emby users the ability to request content by themselves! Ombi can be linked to multiple TV Show and Movie DVR tools to create a seamless end-to-end experience for your users.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Ombi/icon.svg"
+    },
+    {
+      "id": "openlist",
+      "compose": "apps/openlist/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/OpenList/docker-compose.yml",
+      "title": "OpenList",
+      "tagline": "Mount your cloud drive on your home NAS",
+      "description": "OpenList is a community-driven, self-hosted file listing and cloud drive mounting service that supports multiple storage backends in one place. It brings local storage plus services like OneDrive, Google Drive, S3, WebDAV, SMB, and many other providers into one browser-based file hub. With previews, uploads, sharing, WebDAV, offline download, and package download built in, it works well for home NAS setups, personal cloud libraries, and lightweight team file portals.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/OpenList/icon.svg"
+    },
+    {
+      "id": "openspeedtest",
+      "compose": "apps/openspeedtest/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/OpenSpeedTest/docker-compose.yml",
+      "title": "OpenSpeedTest",
+      "tagline": "HTML5 Network Speed Test Server.",
+      "description": "An application for launching HTML5 Network Speed Test Server. You can test download \u0026 upload speed from any device within your network with a web browser that is IE10 or new.",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/OpenSpeedTest/icon.svg"
+    },
+    {
+      "id": "pdfding",
+      "compose": "apps/pdfding/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PdfDing/docker-compose.yml",
+      "title": "PdfDing",
+      "tagline": "Selfhosted PDF manager, viewer and editor",
+      "description": "PdfDing is a selfhosted PDF manager, viewer and editor offering a seamless user experience on multiple devices. It's designed to be minimal, fast, and easy to set up using Docker.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PdfDing/icon.svg"
     },
     {
       "id": "peanut",
@@ -180,6 +421,39 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Pingvin-Share/icon.svg"
     },
     {
+      "id": "pocketbase",
+      "compose": "apps/pocketbase/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PocketBase/docker-compose.yml",
+      "title": "PocketBase",
+      "tagline": "Open Source realtime backend in 1 file",
+      "description": "PocketBase is an open-source backend solution that combines a real-time database, authentication, file storage, and an admin dashboard into a single, portable executable.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PocketBase/icon.svg"
+    },
+    {
+      "id": "podfetch",
+      "compose": "apps/podfetch/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PodFetch/docker-compose.yml",
+      "title": "PodFetch",
+      "tagline": "Sleek podcast downloader with GPodder sync",
+      "description": "PodFetch is a sleek and efficient self-hosted podcast manager written in Rust. It automatically downloads new episodes of your favorite podcasts on a configurable interval and lets you listen to them from a clean, fast web UI on any device.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PodFetch/icon.png"
+    },
+    {
+      "id": "prowlarr",
+      "compose": "apps/prowlarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Prowlarr/docker-compose.yml",
+      "title": "Prowlarr",
+      "tagline": "Integration of various PVR applications",
+      "description": "Prowlarr is an indexer manager/proxy built on the popular *arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports management of both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Lidarr, Mylar3, Radarr, Readarr, and Sonarr offering complete management of your indexers with no per app Indexer setup required (we do it all).",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Prowlarr/icon.svg"
+    },
+    {
       "id": "psitransfer",
       "compose": "apps/psitransfer/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -202,6 +476,50 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/RetroArch/icon.svg"
     },
     {
+      "id": "sickchill",
+      "compose": "apps/sickchill/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Sickchill/docker-compose.yml",
+      "title": "Sickchill",
+      "tagline": "Automatic video library manager for TV Shows",
+      "description": "SickChill is an automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic: automatic torrent/nzb searching, downloading, and processing at the qualities you want.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Sickchill/icon.svg"
+    },
+    {
+      "id": "siyuan-note",
+      "compose": "apps/siyuan-note/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Siyuan-Note/docker-compose.yml",
+      "title": "SiYuan Note",
+      "tagline": "Private personal knowledge management",
+      "description": "Experience Seamless Knowledge Management with SiYuan. SiYuan redefines knowledge management by seamlessly integrating with your home TV, mobile devices, and other platforms. Unlike traditional knowledge systems, SiYuan offers a cohesive and flexible environment that adapts to your lifestyle, allowing you to access and organize information effortlessly across all your devices. Whether you are a creator or a regular consumer, SiYuan's innovative approach ensures your knowledge is always at your fingertips.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Siyuan-Note/icon.svg"
+    },
+    {
+      "id": "smokeping",
+      "compose": "apps/smokeping/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Smokeping/docker-compose.yml",
+      "title": "Smokeping",
+      "tagline": "Free open source network performance monitoring tool",
+      "description": "keeps track of your network latency.",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Smokeping/icon.svg"
+    },
+    {
+      "id": "snapotter",
+      "compose": "apps/snapotter/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/SnapOtter/docker-compose.yml",
+      "title": "SnapOtter",
+      "tagline": "Self-hosted file toolkit for images, video, audio, PDFs, and files",
+      "description": "SnapOtter is an open-source, self-hosted file manipulation suite with 200+ tools across images, video, audio, PDFs, and files. It includes batch processing, reusable pipelines, local AI tools, a browser image editor, and a REST API so files stay on your own server.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/SnapOtter/icon.png"
+    },
+    {
       "id": "swingmusic",
       "compose": "apps/swingmusic/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -213,6 +531,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/SwingMusic/icon.svg"
     },
     {
+      "id": "tautulli",
+      "compose": "apps/tautulli/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Tautulli/docker-compose.yml",
+      "title": "Tautulli",
+      "tagline": "Monitor your Plex Media Server and much more.",
+      "description": "Tautulli is a 3rd party application that you can run alongside your Plex Media Server to monitor activity and track various statistics.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Tautulli/icon.svg"
+    },
+    {
       "id": "threadfin",
       "compose": "apps/threadfin/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -222,6 +551,61 @@
       "description": "Threadfin is a M3U proxy server for Plex, Emby, Jellyfin and any client and provider which supports the .TS and .M3U8 (HLS) streaming formats.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Threadfin/icon.svg"
+    },
+    {
+      "id": "transmission",
+      "compose": "apps/transmission/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Transmission/docker-compose.yml",
+      "title": "Transmission",
+      "tagline": "Transmission is a cross-platform BitTorrent client",
+      "description": "Transmission is a BitTorrent client designed for simplicity and powerful performance, delivering an efficient and user-friendly downloading experience. It comes equipped with all the essential features you expect, including encryption, a web interface, peer exchange, magnet links, DHT, µTP, UPnP and NAT-PMP port forwarding, webseed support, watch directories, tracker editing, global and per-torrent speed limits, and more.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Transmission/icon.svg"
+    },
+    {
+      "id": "unifi-controller",
+      "compose": "apps/unifi-controller/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Unifi-controller/docker-compose.yml",
+      "title": "Unifi-controller [legacy]",
+      "tagline": "The Unifi-controller software is a powerful, enterprise wireless software engine ideal for high-density client deployments requiring low latency and high uptime performance.",
+      "description": "For Unifi to adopt other devices, e.g. an Access Point, it is required to change the inform IP address. Because Unifi runs inside Docker by default it uses an IP address not accessible by other devices. To change this go to Settings \u003e System Settings \u003e Controller Configuration and set the Controller Hostname/IP to a hostname or IP address accessible by your devices. Additionally the checkbox \"Override inform host with controller hostname/IP\" has to be checked, so that devices can connect to the controller during adoption (devices use the inform-endpoint during adoption).",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Unifi-controller/icon.svg"
+    },
+    {
+      "id": "uptimekuma",
+      "compose": "apps/uptimekuma/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/UptimeKuma/docker-compose.yml",
+      "title": "Uptime Kuma",
+      "tagline": "A fancy monitoring tool",
+      "description": "Uptime Kuma is a free, easy-to-use self-hosted monitoring tool designed for real-time tracking of network services and infrastructure, offering a modern interface and robust functionality. It provides an intuitive Web dashboard for managing services, ideal for individual developers, home lab users, and small teams.",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/UptimeKuma/icon.svg"
+    },
+    {
+      "id": "vaultwarden",
+      "compose": "apps/vaultwarden/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Vaultwarden/docker-compose.yml",
+      "title": "Vaultwarden",
+      "tagline": "A self-hosted Bitwarden server",
+      "description": "Alternative implementation of the Bitwarden server API written in Rust and compatible with upstream Bitwarden clients*, perfect for self-hosted deployment where running the official resource-heavy service might not be ideal.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Vaultwarden/icon.svg"
+    },
+    {
+      "id": "wallabag",
+      "compose": "apps/wallabag/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Wallabag/docker-compose.yml",
+      "title": "Wallabag",
+      "tagline": "Save and classify articles. Read them later. Freely.",
+      "description": "Wallabag is a web page saving app that allows users to save articles for offline reading, extracting content for a distraction-free experience. Its intuitive Web interface enables saving articles with a click, ensuring users can read them at their convenience.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Wallabag/icon.svg"
     },
     {
       "id": "dispatcharr",
@@ -244,6 +628,16 @@
       "description": "oPodSync is a podcast synchronization service that allows users to sync their podcast subscriptions and listening progress across multiple devices. It provides a server-side solution for managing podcast data and ensures that users can seamlessly switch between their devices.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/oPodSync/icon.svg"
+    },
+    {
+      "id": "playit-agent",
+      "compose": "apps/playit-agent/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/playit-agent/docker-compose.yml",
+      "title": "Playit Agent",
+      "tagline": "A free reverse proxy for tunneling services (not self-hosted).",
+      "category": "Networking",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/playit-agent/icon.svg"
     },
     {
       "id": "castleparcel",

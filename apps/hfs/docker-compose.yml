@@ -1,0 +1,79 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/HFS/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/IceWhaleTech-CasaOS-AppStore.txt.
+name: hfs
+services:
+    hfs:
+        environment:
+            HFS_INITIAL_ADMIN_PASSWORD: please-change
+            HFS_PORT: "80"
+        image: rejetto/hfs:v3.3.4
+        ports:
+            - protocol: tcp
+              published: "8082"
+              target: 80
+        restart: unless-stopped
+        volumes:
+            - ./hfs-data:/data
+            - ./hfs-shares:/shares
+        x-casaos:
+            envs:
+                - container: HFS_INITIAL_ADMIN_PASSWORD
+                  description:
+                    en_US: Initial admin password, used only when no configuration file exists. After installation, change it in HFS Admin under Accounts.
+            ports:
+                - container: "80"
+                  description:
+                    en_US: HFS web interface
+            volumes:
+                - container: /data
+                  description:
+                    en_US: HFS configuration and accounts
+                - container: /shares
+                  description:
+                    en_US: Files to share. Choose a host folder; keep the container path /shares.
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: rejetto
+    category: Productivity
+    description:
+        en_US: |
+            HFS is an HTTP file server with uploads, downloads, user accounts, permissions,
+            a virtual file system and plugins. Manage it through the Admin panel and share
+            files with users through the web interface.
+            This installation starts with a dedicated empty shared folder. To share an
+            existing folder, change the host path of the /shares volume in app settings.
+    developer: rejetto
+    docs: https://github.com/rejetto/hfs/wiki/Docker
+    icon: https://raw.githubusercontent.com/rejetto/hfs/main/admin/public/hfs-logo-icon.svg
+    id: com.rejetto.hfs
+    index: /~/admin/
+    main: hfs
+    port_map: "8082"
+    repo: https://github.com/rejetto/hfs
+    scheme: http
+    support: https://github.com/rejetto/hfs/issues
+    tagline:
+        en_US: Share files through your browser
+    tips:
+        before_install:
+            en_US: |
+                **First login**
+
+                | Username | Password |
+                |----------|----------|
+                | `admin` | `please-change` |
+
+                After logging in, open **Accounts**, select **admin**, and change the password.
+
+                To choose your own password before installation, use Custom Installation
+                instead of Install. Under Environment Variables, replace the value of
+                HFS_INITIAL_ADMIN_PASSWORD with your password (not username:password).
+                This variable is only used when no configuration file exists.
+                After installation, change passwords in HFS Admin, not in app settings.
+    title:
+        en_US: HFS
+    version: 3.3.4
+    website: https://rejetto.com/hfs/
