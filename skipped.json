@@ -837,7 +837,7 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/CADCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.cadcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.cadcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -847,17 +847,17 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/DeckCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.deckcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.deckcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/DesignCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.designcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.designcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/EffectCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.effectcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.effectcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -867,17 +867,17 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/FigCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.figcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.figcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/FileBot/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.filebot: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.filebot: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/FilmCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.filmcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.filmcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -892,27 +892,27 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/GridCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.gridcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.gridcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/HandBrake/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.handbrake: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.handbrake: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/JDownloader/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.jdownloader: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.jdownloader: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/Krusader/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.krusader: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.krusader: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/LightCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.lightcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.lightcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -922,7 +922,7 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/Obsidian/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.obsidian: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.obsidian: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -932,12 +932,12 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/PdfCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.pdfcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.pdfcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/PhotoCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.photocraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.photocraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -947,7 +947,7 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/PrusaSlicer/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.prusaslicer: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.prusaslicer: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -962,12 +962,12 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/SoundCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.soundcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.soundcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/Stellarium/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.stellarium: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.stellarium: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -977,12 +977,12 @@
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/VectorCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.vectorcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.vectorcraft: environment: PGID: variable interpolation is unsupported"
     },
     {
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
       "source": "Apps/WordCraft/docker-compose.yml",
-      "reason": "incompatible catalog Compose: services.wordcraft: unsupported field \"shm_size\""
+      "reason": "incompatible catalog Compose: services.wordcraft: environment: PGID: variable interpolation is unsupported"
     }
   ]
 }
