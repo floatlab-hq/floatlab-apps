@@ -1,0 +1,13 @@
+{
+  "upstream": {
+    "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+    "commit": "07178f6d2c2797bd93e4260ba72f3ee972b1041e"
+  },
+  "apps": [
+    {
+      "id": "pingvin-share",
+      "compose": "apps/pingvin-share/docker-compose.yml",
+      "source": "Apps/Pingvin-Share/docker-compose.yml"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Adapted by FloatLab from IceWhaleTech/CasaOS-AppStore at 07178f6d2c2797bd93e4260ba72f3ee972b1041e.
+# Source: Apps/Pingvin-Share/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See LICENSE.
+name: pingvin-share
+services:
+    pingvin-share:
+        deploy:
+            resources:
+                reservations:
+                    memory: 256M
+        environment:
+            TRUST_PROXY: false
+        image: stonith404/pingvin-share
+        ports:
+            - protocol: tcp
+              published: "3410"
+              target: 3000
+        restart: unless-stopped
+        volumes:
+            - bind:
+                create_host_path: true
+              source: ./vol-data-de631902d6dc7649
+              target: /opt/app/backend/data
+              type: bind
+            - bind:
+                create_host_path: true
+              source: ./vol-images-fa2352e2c3fa4c4a
+              target: /opt/app/frontend/public/img
+              type: bind
