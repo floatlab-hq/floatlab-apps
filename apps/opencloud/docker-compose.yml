@@ -1,0 +1,62 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/OpenCloud/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: opencloud
+services:
+    opencloud:
+        environment:
+            BRANDING_APP: "false"
+            FULLTEXT_SEARCH: "false"
+            IDM_ADMIN_PASSWORD: casaos
+            IDM_CREATE_DEMO_USERS: "false"
+            OC_INSECURE: "true"
+            OC_LOG_LEVEL: info
+            OC_URL: https://YOUR-SERVER-IP:9200
+            OFFICE: "off"
+            PGID: $PGID
+            PROXY_ENABLE_APP_AUTH: "false"
+            PROXY_TLS: "true"
+            PUID: $PUID
+            STORAGE_USERS_DECOMPOSEDS3_REGION: default
+            STORAGE_USERS_DRIVER: posix
+        image: junkerderprovinz/opencloud:rolling
+        labels:
+            glance.description: File sync and share
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/opencloud/icon.png?v=2
+            glance.name: OpenCloud
+            homepage.description: File sync and share
+            homepage.group: Cloud
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/opencloud/icon.png?v=2
+            homepage.name: OpenCloud
+        ports:
+            - 9200:9200
+        restart: unless-stopped
+        volumes:
+            - ./opencloud-opencloud:/etc/opencloud
+            - ./opencloud-opencloud-2:/var/lib/opencloud
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: 'One-click OpenCloud file sync & share: auto-runs init, heals appdata permissions and honours PUID/PGID.'
+    developer: OpenCloud
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/OpenCloud/icon.png
+    id: com.junkerderprovinz.opencloud
+    index: /
+    main: opencloud
+    port_map: "9200"
+    repo: https://github.com/junkerderprovinz/opencloud
+    scheme: https
+    support: https://github.com/junkerderprovinz/opencloud/issues
+    tagline:
+        en_US: 'One-click OpenCloud file sync & share: auto-runs init, heals appdata permissions and honours PUID/PGID.'
+    tips:
+        before_install:
+            en_US: Set OC_URL under Custom Installation before the first start. Starts with IDM_ADMIN_PASSWORD as casaos. Change it under Custom Installation before you store real data.
+    title:
+        en_US: OpenCloud
+    version: 1.4.10

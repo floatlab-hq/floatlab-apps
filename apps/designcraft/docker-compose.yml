@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/DesignCraft/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: designcraft
+services:
+    designcraft:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/designcraft:latest
+        labels:
+            glance.description: Page layout for magazines and flyers
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/designcraft/icon.png
+            glance.name: DesignCraft
+            homepage.description: Page layout for magazines and flyers
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/designcraft/icon.png
+            homepage.name: DesignCraft
+        ports:
+            - 32021:3001
+            - 32020:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./designcraft-config:/config
+            - ./designcraft-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: DesignCraft, page layout and publishing for print and PDF, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.
+    developer: ArtCraft team
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/DesignCraft/icon.png
+    id: com.junkerderprovinz.designcraft
+    index: /
+    main: designcraft
+    port_map: "32021"
+    repo: https://github.com/junkerderprovinz/artcraft-apps
+    scheme: https
+    support: https://github.com/junkerderprovinz/artcraft-apps/issues
+    tagline:
+        en_US: 'DesignCraft on a Selkies web desktop: lay out magazines and flyers in the browser and export print-ready PDFs.'
+    title:
+        en_US: DesignCraft
+    version: 1.1.2

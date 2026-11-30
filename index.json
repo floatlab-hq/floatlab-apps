@@ -81,6 +81,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Alist/icon.svg"
     },
     {
+      "id": "anaconda3",
+      "compose": "apps/anaconda3/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Anaconda3/docker-compose.yml",
+      "title": "Anaconda3",
+      "tagline": "Your machine learning Env work with Jupyter Lab",
+      "description": "Your machine learning Env work with Jupyter Lab",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Anaconda3/icon.svg"
+    },
+    {
       "id": "audiobookshelf",
       "compose": "apps/audiobookshelf/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -90,6 +101,17 @@
       "description": "Audiobookshelf is a self-hosted media server designed for managing and streaming audiobooks, podcasts, and e-books, offering a secure and flexible solution for personal media libraries. Its lightweight architecture and intuitive Web interface (available as a Progressive Web App, PWA) enable seamless access from any browser, while beta Android and iOS apps support offline listening, catering to privacy-focused media enthusiasts.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Audiobookshelf/icon.svg"
+    },
+    {
+      "id": "autobrr",
+      "compose": "apps/autobrr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Autobrr/docker-compose.yml",
+      "title": "Autobrr",
+      "tagline": "Modern, easy to use download automation for torrents and usenet.",
+      "description": "Autobrr is the modern download automation tool for torrents and usenet. With inspiration and ideas from tools like trackarr, autodl-irssi and flexget we built one tool that can do it all, and then some.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Autobrr/icon.svg"
     },
     {
       "id": "bazarr",
@@ -112,6 +134,49 @@
       "description": "Beaver Habit Tracker is a self-hosted habit tracking tool designed for users who want to effortlessly monitor daily behaviors without the stress of goal-setting. Its intuitive Web interface offers a pressure-free tracking experience, ideal for those focused on behavior observation and personal growth.",
       "category": "Productivity",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/BeaverHabitTracker/icon.svg"
+    },
+    {
+      "id": "bentopdf",
+      "compose": "apps/bentopdf/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/BentoPDF/docker-compose.yml",
+      "title": "BentoPDF",
+      "tagline": "Privacy-first, self-hosted PDF toolkit",
+      "description": "**Your PDFs never leave your device.** BentoPDF is a privacy-first PDF toolkit that runs entirely in your browser. Every merge, split, conversion, and edit happens locally on your machine — no file is ever uploaded to a server. More than 50 tools are bundled into one clean, fast, ad-free interface.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/BentoPDF/icon.svg"
+    },
+    {
+      "id": "calibre-web",
+      "compose": "apps/calibre-web/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Calibre-web/docker-compose.yml",
+      "title": "Calibre-web",
+      "tagline": "Web app for browsing, reading and downloading eBooks stored in a Calibre database",
+      "description": "Calibre-web is a web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database. It is also possible to integrate google drive and edit metadata and your calibre library through the app itself.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Calibre-web/icon.svg"
+    },
+    {
+      "id": "chatgpt-next-web",
+      "compose": "apps/chatgpt-next-web/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/ChatGPT-Next-Web/docker-compose.yml",
+      "title": "ChatGPT Next Web",
+      "tagline": "A well-designed cross-platform ChatGPT UI.",
+      "description": "An intelligent chat application based on ChatGPT, supports fast deployment, Markdown, beautiful UI, fluid response, privacy and security, and allows customization of preset roles for quick creation, sharing, and debugging of personalized conversations.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/ChatGPT-Next-Web/icon.svg"
+    },
+    {
+      "id": "chatbotui",
+      "compose": "apps/chatbotui/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/ChatbotUI/docker-compose.yml",
+      "title": "Chatbot UI",
+      "tagline": "Open source chat UI for AI models",
+      "description": "Chatbot UI is an open source chat UI for AI models.",
+      "category": "AI"
     },
     {
       "id": "convertx",
@@ -158,6 +223,27 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Ddns-go/icon.svg"
     },
     {
+      "id": "deluge",
+      "compose": "apps/deluge/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Deluge/docker-compose.yml",
+      "title": "Deluge",
+      "tagline": "A lightweight and free BitTorrent client.",
+      "description": "Deluge contains the common features to BitTorrent clients such as Protocol Encryption, DHT, Local Peer Discovery (LSD), Peer Exchange (PEX), UPnP, NAT-PMP, Proxy support, Web seeds, global and per-torrent speed limits. As Deluge heavily utilises the ​libtorrent library it has a comprehensive list of the ​features provided.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Deluge/icon.svg"
+    },
+    {
+      "id": "downtify",
+      "compose": "apps/downtify/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Downtify/docker-compose.yml",
+      "title": "Downtify",
+      "tagline": "Download Spotify music with album art and metadata",
+      "description": "With Downtify you can download Spotify musics containing album art, track names, album title and other metadata about the songs. Just copy the Spotify link, whether it's a single song, an album, etc. As soon as your downloads are complete you will be notified!",
+      "category": "Media"
+    },
+    {
       "id": "duplicati",
       "compose": "apps/duplicati/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -200,6 +286,17 @@
       "description": "Excalidraw is a virtual hand-drawn style whiteboard platform supporting infinite canvas and end-to-end encrypted collaboration. An intuitive interface offers a hand-drawn experience, ideal for brainstorming, design sketches, or educational scenarios, meeting diverse creative needs.",
       "category": "Productivity",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Excalidraw/icon.svg"
+    },
+    {
+      "id": "filedrop",
+      "compose": "apps/filedrop/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Filedrop/docker-compose.yml",
+      "title": "FileDrop",
+      "tagline": "FileDrop is a free, open source file sharing service",
+      "description": "FileDrop is a self-hosted file sharing service that allows you to easily share files with family, friends, or colleagues. It's been designed to be easy to use and light on resources.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Filedrop/icon.svg"
     },
     {
       "id": "flowiseai",
@@ -300,6 +397,39 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Jackett/icon.svg"
     },
     {
+      "id": "kavita",
+      "compose": "apps/kavita/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Kavita/docker-compose.yml",
+      "title": "Kavita",
+      "tagline": "Kavita is a free and open source web based Comic and Book Server.",
+      "description": "Kavita is a self-hosted digital library app designed for managing and reading comics, light novels, and e-books (supporting CBZ, CBR, EPUB, PDF, and more), offering a secure and convenient solution for personal reading collections. Its responsive Web interface allows users to access content effortlessly via any browser, with fullscreen reading and full localization support, ideal for comic and e-book enthusiasts building personalized digital libraries.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Kavita/icon.svg"
+    },
+    {
+      "id": "labelstudio",
+      "compose": "apps/labelstudio/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/LabelStudio/docker-compose.yml",
+      "title": "Label Studio",
+      "tagline": "Label Studio is an open source data labeling tool. It lets you label data types like audio, text, images, videos, and time series with a simple and straightforward UI and export to various model formats. It can be used to prepare raw data or improve existing training data to get more accurate ML models.",
+      "description": "Label Studio is an open source data labeling tool. It lets you label data types like audio, text, images, videos, and time series with a simple and straightforward UI and export to various model formats. It can be used to prepare raw data or improve existing training data to get more accurate ML models.",
+      "category": "AI",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/LabelStudio/icon.svg"
+    },
+    {
+      "id": "lazylibrarian",
+      "compose": "apps/lazylibrarian/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Lazylibrarian/docker-compose.yml",
+      "title": "Lazylibrarian",
+      "tagline": "eBook Auto Downloader",
+      "description": "Lazylibrarian is a program to follow authors and grab metadata for all your digital reading needs. It uses a combination of Goodreads Librarything and optionally GoogleBooks as sources for author info and book info. This container is based on the DobyTang fork.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Lazylibrarian/icon.svg"
+    },
+    {
       "id": "lidarr",
       "compose": "apps/lidarr/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -309,6 +439,72 @@
       "description": "Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new albums from your favorite artists and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Lidarr/icon.svg"
+    },
+    {
+      "id": "mariadb",
+      "compose": "apps/mariadb/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/MariaDB/docker-compose.yml",
+      "title": "MariaDB",
+      "tagline": "MariaDB Server is one of the most popular database servers in the world. It's made by the original developers of MySQL and guaranteed to stay open source.",
+      "description": "MariaDB Server is one of the most popular open source relational databases. It’s made by the original developers of MySQL and guaranteed to stay open source. It is part of most cloud offerings and the default in most Linux distributions.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/MariaDB/icon.svg"
+    },
+    {
+      "id": "memos",
+      "compose": "apps/memos/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Memos/docker-compose.yml",
+      "title": "Memos",
+      "tagline": "Memos is a lightweight, self-hosted memo hub. Open Source and Free forever.",
+      "description": "Memos is a lightweight, open-source, self-hosted note-taking application that offers a secure and streamlined solution for users prioritizing privacy and data control. All notes are stored on the user’s own server, eliminating risks associated with third-party cloud services. Its minimalist Web interface supports Markdown syntax and tag-based organization, enabling effortless capture of ideas, personal knowledge management, or small-scale team collaboration. The open-source design ensures transparency, long-term maintainability, and no subscription costs, making it ideal for users seeking data ownership and cost efficiency.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Memos/icon.svg"
+    },
+    {
+      "id": "mongo",
+      "compose": "apps/mongo/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Mongo/docker-compose.yml",
+      "title": "MongoDB",
+      "tagline": "A free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata.",
+      "description": "MongoDB is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata. MongoDB is developed by MongoDB Inc., and is published under a combination of the Server Side Public License and the Apache License.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Mongo/icon.svg"
+    },
+    {
+      "id": "mongodb4",
+      "compose": "apps/mongodb4/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/MongoDB4/docker-compose.yml",
+      "title": "MongoDB 4",
+      "tagline": "A free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata.",
+      "description": "MongoDB is a free and open-source cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata. MongoDB is developed by MongoDB Inc., and is published under a combination of the Server Side Public License and the Apache License.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/MongoDB4/icon.svg"
+    },
+    {
+      "id": "mylar3",
+      "compose": "apps/mylar3/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Mylar3/docker-compose.yml",
+      "title": "Mylar3",
+      "tagline": "Automatic comic book (cbr/cbz) downloader",
+      "description": "Mylar is an automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents. Mylar allows you to create a watchlist of series that it monitors for various things (new issues, updated information, etc). It will grab, sort, and rename downloaded issues. It will also allow you to monitor weekly pull-lists for items belonging to said watchlisted series to download, as well as being able to monitor and maintain story-arcs.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Mylar3/icon.svg"
+    },
+    {
+      "id": "n8n",
+      "compose": "apps/n8n/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/N8n/docker-compose.yml",
+      "title": "n8n",
+      "tagline": "Workflow automation tool",
+      "description": "n8n is a powerful open-source workflow automation and conversational AI platform that blends the flexibility of coding with the simplicity of no-code development, empowering users to create efficient and secure automation workflows. It seamlessly connects any app with an API, leveraging native AI capabilities (like LangChain-based AI agent workflows) to process custom data, ideal for personal task management, team collaboration, or enterprise-grade automation. Its vibrant community offers over 400 integrations and 900+ ready-to-use templates, enabling users to deploy automations quickly.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/N8n/icon.svg"
     },
     {
       "id": "nextcloud",
@@ -342,6 +538,17 @@
       "description": "NZBGet can run on almost any device - classic PC, NAS, media player, SAT-receiver, WLAN-router, etc. The download area provides precompiled binaries for Windows, macOS, Linux (compatible with many CPUs and platform variants), FreeBSD and Android. For other platforms the program can be compiled from sources.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Nzbget/icon.svg"
+    },
+    {
+      "id": "obsidian",
+      "compose": "apps/obsidian/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Obsidian/docker-compose.yml",
+      "title": "Obsidian",
+      "tagline": "Obsidian is a knowledge management app for creating, linking, and visually organizing Markdown notes.",
+      "description": "Obsidian is a self-hosted knowledge management app designed for creating, linking, and organizing notes, operating on local Markdown files, leveraging WebDAV and kasmVNC remote desktop technology to deliver a near-native experience in browsers. Its intuitive interface supports storing and editing notes on devices, ensuring full data ownership, ideal for crafting a lasting second brain.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Obsidian/icon.svg"
     },
     {
       "id": "ollama",
@@ -388,6 +595,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/OpenSpeedTest/icon.svg"
     },
     {
+      "id": "overseerr",
+      "compose": "apps/overseerr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Overseerr/docker-compose.yml",
+      "title": "Overseerr",
+      "tagline": "Overseerr is a request management and media discovery tool built to work with your existing Plex ecosystem.",
+      "description": "Overseerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Overseerr/icon.svg"
+    },
+    {
       "id": "pdfding",
       "compose": "apps/pdfding/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -408,6 +626,28 @@
       "description": "PeaNUT is a web-based UPS monitoring system specifically designed for monitoring Uninterruptible Power Supplies (UPS). It provides a user-friendly interface for monitoring UPS status, battery life, and power outage notifications to ensure your systems are always protected.",
       "category": "Home",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Peanut/icon.svg"
+    },
+    {
+      "id": "photoprism",
+      "compose": "apps/photoprism/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PhotoPrism/docker-compose.yml",
+      "title": "PhotoPrism",
+      "tagline": "Browse Your Life in Images",
+      "description": "Your AI-Powered Photos App for the Decentralized Web",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PhotoPrism/icon.svg"
+    },
+    {
+      "id": "pinchflat",
+      "compose": "apps/pinchflat/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Pinchflat/docker-compose.yml",
+      "title": "Pinchflat",
+      "tagline": "Your next YouTube media manager",
+      "description": "Pinchflat is a self-hosted app for downloading YouTube content built using yt-dlp. It's designed to be lightweight, self-contained, and easy to use. You set up rules for how to download content from YouTube channels or playlists and it'll do the rest, periodically checking for new content.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Pinchflat/icon.svg"
     },
     {
       "id": "pingvin-share",
@@ -443,6 +683,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PodFetch/icon.png"
     },
     {
+      "id": "postgresql",
+      "compose": "apps/postgresql/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/PostgreSQL/docker-compose.yml",
+      "title": "PostgreSQL",
+      "tagline": "PostgreSQL is an advanced, enterprise-class, and open-source relational database system. PostgreSQL supports both SQL (relational) and JSON (non-relational) querying.",
+      "description": "PostgreSQL is a powerful, open source object-relational database system with over 35 years of active development that has earned it a strong reputation for reliability, feature robustness, and performance.",
+      "category": "Developer",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PostgreSQL/icon.svg"
+    },
+    {
       "id": "prowlarr",
       "compose": "apps/prowlarr/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -463,6 +714,28 @@
       "description": "PsiTransfer is a simple, self-hosted open-source file sharing service that allows you to share files securely and easily without registration.",
       "category": "Productivity",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/PsiTransfer/icon.png"
+    },
+    {
+      "id": "radarr",
+      "compose": "apps/radarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Radarr/docker-compose.yml",
+      "title": "Radarr",
+      "tagline": "The movie collection manager for Usenet and BitTorrent users",
+      "description": "Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Radarr/icon.svg"
+    },
+    {
+      "id": "readarr",
+      "compose": "apps/readarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Readarr/docker-compose.yml",
+      "title": "Readarr",
+      "tagline": "Ebook and audiobook collection manager for Usenet and BitTorrent users.",
+      "description": "Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Readarr/icon.svg"
     },
     {
       "id": "retroarch",
@@ -520,6 +793,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/SnapOtter/icon.png"
     },
     {
+      "id": "sonarr",
+      "compose": "apps/sonarr/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Sonarr/docker-compose.yml",
+      "title": "Sonarr",
+      "tagline": "The PVR for Usenet and BitTorrent users",
+      "description": "Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Sonarr/icon.svg"
+    },
+    {
       "id": "swingmusic",
       "compose": "apps/swingmusic/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -529,6 +813,17 @@
       "description": "Swing Music is a fast, beautiful, self-hosted music player designed for your local audio files, offering a sleek experience akin to Spotify but powered by your own music library. Simply run the app and access your music collection effortlessly through a web browser.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/SwingMusic/icon.svg"
+    },
+    {
+      "id": "syncthing",
+      "compose": "apps/syncthing/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/Syncthing/docker-compose.yml",
+      "title": "Syncthing",
+      "tagline": "Open decentralized file synchronization",
+      "description": "# Unlocking the True Potential of Data Backup",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Syncthing/icon.svg"
     },
     {
       "id": "tautulli",
@@ -597,6 +892,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/Vaultwarden/icon.svg"
     },
     {
+      "id": "vocechat",
+      "compose": "apps/vocechat/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/VoceChat/docker-compose.yml",
+      "title": "VoceChat",
+      "tagline": "Have a Private Social Space Hosted on Your Site",
+      "description": "VoceChat is a secure chat software designed for independent deployment, offering a flexible solution for seamless communication. It combines instant messaging with channel-based group chats, allowing you to engage in one-on-one conversations or create themed channels for group discussions.",
+      "category": "Social",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/VoceChat/icon.svg"
+    },
+    {
       "id": "wallabag",
       "compose": "apps/wallabag/docker-compose.yml",
       "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
@@ -617,6 +923,17 @@
       "description": "Dispatcharr is an IPTV stream management platform for managing channels, streams, EPG data, VOD, and DVR functionality.",
       "category": "Media",
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/dispatcharr/icon.png"
+    },
+    {
+      "id": "nzbfast",
+      "compose": "apps/nzbfast/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/nzbfast/docker-compose.yml",
+      "title": "nzbfast",
+      "tagline": "Fast Usenet downloader with a SABnzbd-compatible API",
+      "description": "nzbfast is a speed-focused Usenet (NZB) downloader written in Rust. It is one small binary with a low memory footprint, and it saturates a fast line with a handful of connections.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/nzbfast/icon.svg"
     },
     {
       "id": "opodsync",
@@ -640,6 +957,28 @@
       "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/playit-agent/icon.svg"
     },
     {
+      "id": "qbittorrent",
+      "compose": "apps/qbittorrent/docker-compose.yml",
+      "repository": "https://github.com/IceWhaleTech/CasaOS-AppStore",
+      "source": "Apps/qBittorrent/docker-compose.yml",
+      "title": "qBittorrent",
+      "tagline": "P2P bittorrent download",
+      "description": "**Elevate Your Home Media Experience**. qBittorrent transforms your home media setup with a polished interface reminiscent of µTorrent, minus the ads. Unlike traditional download tools, it offers a streamlined, efficient, and ad-free experience. This makes it a perfect fit for those seeking a hassle-free way to manage and enjoy their media collections at home.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@07178f6d2c2797bd93e4260ba72f3ee972b1041e/Apps/qBittorrent/icon.svg"
+    },
+    {
+      "id": "cadcraft",
+      "compose": "apps/cadcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/CADCraft/docker-compose.yml",
+      "title": "CADCraft",
+      "tagline": "CADCraft on a Selkies web desktop: 2D drafting with layers, blocks and dimensions, and DXF and DWG files, all in the browser.",
+      "description": "CADCraft, 2D drafting and DXF/DWG drawings in the spirit of AutoCAD, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/CADCraft/icon.png"
+    },
+    {
       "id": "castleparcel",
       "compose": "apps/castleparcel/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -649,6 +988,39 @@
       "description": "CastleParcel is a self-hosted file sharer for big files, like the transfer site everyone already knows, minus the accounts, the size paywalls and someone else's cloud, and sealed so that not even your own server can read what you send. Open the page, drop a file, set an expiry (plus an optional password or download limit), and share a short link or QR code. Files are end-to-end encrypted in your browser before upload, so the server only stores ciphertext and never sees your files, their names or the key. Uploads are resumable (tus), files sit on a local volume and the metadata lives in a single SQLite file, so there is no separate database and no tracking. Set an owner password if you want the castle to yourself: then only you and the guests who know the upload password can send, with passkeys, two-factor and sign-in services such as Pocket ID on top. Recipients never need an account. The UI comes in 42 languages with light and dark mode, and you can brand it with APP_NAME, APP_LOGO and ACCENT_COLOR. Put it behind a reverse proxy and set BASE_URL so share links use your public domain. CastleParcel used to be called featherdrop. The appdata folder keeps that name, so an existing install keeps its shares and every link still opens.",
       "category": "Productivity",
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/CastleParcel/icon.png"
+    },
+    {
+      "id": "deckcraft",
+      "compose": "apps/deckcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/DeckCraft/docker-compose.yml",
+      "title": "DeckCraft",
+      "tagline": "DeckCraft on a Selkies web desktop, for building and presenting PowerPoint decks from any browser.",
+      "description": "DeckCraft, presentations that open and save PowerPoint .pptx decks, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/DeckCraft/icon.png"
+    },
+    {
+      "id": "designcraft",
+      "compose": "apps/designcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/DesignCraft/docker-compose.yml",
+      "title": "DesignCraft",
+      "tagline": "DesignCraft on a Selkies web desktop: lay out magazines and flyers in the browser and export print-ready PDFs.",
+      "description": "DesignCraft, page layout and publishing for print and PDF, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/DesignCraft/icon.png"
+    },
+    {
+      "id": "effectcraft",
+      "compose": "apps/effectcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/EffectCraft/docker-compose.yml",
+      "title": "EffectCraft",
+      "tagline": "EffectCraft on a Selkies web desktop, for motion graphics with compositions, keyframes and effects in the browser.",
+      "description": "EffectCraft, motion graphics and compositing in the spirit of After Effects, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/EffectCraft/icon.png"
     },
     {
       "id": "euro-office",
@@ -662,6 +1034,83 @@
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Euro-Office/icon.png"
     },
     {
+      "id": "figcraft",
+      "compose": "apps/figcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/FigCraft/docker-compose.yml",
+      "title": "FigCraft",
+      "tagline": "FigCraft on a Selkies web desktop: design interfaces with frames and components and click through prototypes in the browser.",
+      "description": "FigCraft, interface design and prototyping in the spirit of Figma, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/FigCraft/icon.png"
+    },
+    {
+      "id": "filebot",
+      "compose": "apps/filebot/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/FileBot/docker-compose.yml",
+      "title": "FileBot",
+      "tagline": "The FileBot media renamer in your browser on a fast Selkies web desktop, dark from the first start. Bring your own FileBot license.",
+      "description": "FileBot, the renamer for movies, shows, anime and music, on a Selkies web desktop. The full FileBot desktop app runs in the container and streams to your browser as H.264 video, so you need no VNC client and no local install. Built for amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/FileBot/icon.png"
+    },
+    {
+      "id": "filmcraft",
+      "compose": "apps/filmcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/FilmCraft/docker-compose.yml",
+      "title": "FilmCraft",
+      "tagline": "FilmCraft on a Selkies web desktop, a nonlinear video editor that cuts the footage on your array from any browser.",
+      "description": "FilmCraft, a nonlinear video editor in the spirit of Premiere Pro, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/FilmCraft/icon.png"
+    },
+    {
+      "id": "garage",
+      "compose": "apps/garage/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Garage/docker-compose.yml",
+      "title": "Garage",
+      "tagline": "Garage's S3-compatible object store and its web admin panel in one container, with the single-node layout and S3 keys created automatically.",
+      "description": "Garage's S3-compatible object store and its web admin panel in one container, with the single-node layout and S3 keys created automatically.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Garage/icon.png"
+    },
+    {
+      "id": "gridcraft",
+      "compose": "apps/gridcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/GridCraft/docker-compose.yml",
+      "title": "GridCraft",
+      "tagline": "GridCraft on a Selkies web desktop: a spreadsheet with formulas and charts that opens and saves Excel workbooks.",
+      "description": "GridCraft, a spreadsheet that opens and saves Excel .xlsx workbooks, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/GridCraft/icon.png"
+    },
+    {
+      "id": "handbrake",
+      "compose": "apps/handbrake/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/HandBrake/docker-compose.yml",
+      "title": "HandBrake",
+      "tagline": "HandBrake's full GUI on a fast Selkies web desktop, GPU-accelerated on NVIDIA, Intel and AMD, with a watch folder that converts on its own.",
+      "description": "The full HandBrake video transcoder GUI in your browser, running on a hardware-accelerated Selkies web desktop. It is dark by default and uses HandBrake's own native GTK dark mode rather than a repainted theme. Transcoding can run on NVIDIA, Intel and AMD GPUs.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/HandBrake/icon.png"
+    },
+    {
+      "id": "jdownloader",
+      "compose": "apps/jdownloader/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/JDownloader/docker-compose.yml",
+      "title": "JDownloader",
+      "tagline": "JDownloader 2 with a complete, sleek dark UI out of the box, on a fast Selkies web desktop in your browser. No VNC client, no install.",
+      "description": "JDownloader 2 with a dark mode GUI and full clipboard support out of the box. The download list, link grabber and settings are all dark, and everything runs on a hardware-accelerated Selkies web desktop. It looks like this from the first start, without tweaking or add-ons.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/JDownloader/icon.png"
+    },
+    {
       "id": "knightloader",
       "compose": "apps/knightloader/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -673,6 +1122,83 @@
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/KnightLoader/icon.png"
     },
     {
+      "id": "krusader",
+      "compose": "apps/krusader/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Krusader/docker-compose.yml",
+      "title": "Krusader",
+      "tagline": "Twin-pane KDE file manager with a native dark theme on a fast Selkies web desktop, with Kate, krename and RAR built in.",
+      "description": "Krusader file manager with native Dark Mode, running on a hardware-accelerated Selkies web desktop. It responds much faster than the noVNC-based Krusader containers (binhex / jlesage / ich777).",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Krusader/icon.png"
+    },
+    {
+      "id": "lightcraft",
+      "compose": "apps/lightcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/LightCraft/docker-compose.yml",
+      "title": "LightCraft",
+      "tagline": "LightCraft on a Selkies web desktop, a photo library and raw developer that sits right next to the photos on your array.",
+      "description": "LightCraft, a photo library and raw developer in the spirit of Lightroom, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/LightCraft/icon.png"
+    },
+    {
+      "id": "opencloud",
+      "compose": "apps/opencloud/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/OpenCloud/docker-compose.yml",
+      "title": "OpenCloud",
+      "tagline": "One-click OpenCloud file sync \u0026 share: auto-runs init, heals appdata permissions and honours PUID/PGID.",
+      "description": "One-click OpenCloud file sync \u0026 share: auto-runs init, heals appdata permissions and honours PUID/PGID.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/OpenCloud/icon.png"
+    },
+    {
+      "id": "pdfcraft",
+      "compose": "apps/pdfcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/PdfCraft/docker-compose.yml",
+      "title": "PdfCraft",
+      "tagline": "PdfCraft on a Selkies web desktop, for reading, editing, signing and running OCR on PDFs in the browser.",
+      "description": "PdfCraft, a PDF reader and editor with forms, annotations and OCR, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/PdfCraft/icon.png"
+    },
+    {
+      "id": "photocraft",
+      "compose": "apps/photocraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/PhotoCraft/docker-compose.yml",
+      "title": "PhotoCraft",
+      "tagline": "PhotoCraft on a Selkies web desktop: a layered photo editor in the browser that opens PSD, Krita and Affinity files.",
+      "description": "PhotoCraft, a layered photo editor that opens PSD, Krita and Affinity files, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/PhotoCraft/icon.png"
+    },
+    {
+      "id": "pocket-id",
+      "compose": "apps/pocket-id/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Pocket-ID/docker-compose.yml",
+      "title": "Pocket-ID",
+      "tagline": "Passkey login for every app on your server that speaks OpenID Connect, with users, groups and an audit log, on SQLite or PostgreSQL.",
+      "description": "A small OpenID Connect provider that signs people in with passkeys instead of passwords. Put it in front of the apps on your server that support OIDC login, from the photo library to the dashboards, and all of them share one login: a fingerprint, a face or a security key. Nobody has a password left to reuse or leak.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Pocket-ID/icon.png"
+    },
+    {
+      "id": "prusaslicer",
+      "compose": "apps/prusaslicer/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/PrusaSlicer/docker-compose.yml",
+      "title": "PrusaSlicer",
+      "tagline": "The PrusaSlicer 3D-printing slicer in your browser on a fast Selkies web desktop: slice and export G-code, no VNC client (amd64 + arm64).",
+      "description": "PrusaSlicer, the FDM/SLA 3D-printing slicer from Prusa Research, on a Selkies web desktop. Slice in your browser: no VNC client, no local install. LinuxServer ship OrcaSlicer and Cura on Selkies but no PrusaSlicer; the only other browser images are years-old, abandoned noVNC builds. This is a maintained, modern Selkies (WebRTC) build for amd64 and arm64.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/PrusaSlicer/icon.png"
+    },
+    {
       "id": "qdrant",
       "compose": "apps/qdrant/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -682,6 +1208,17 @@
       "description": "Qdrant is a vector database. It stores embeddings together with a JSON payload and finds the closest matches in milliseconds. RAG pipelines look up their context there, and AI agents keep their long-term memory in it. This is the official qdrant/qdrant image, with the HTTP API and the web dashboard on port 6333 and gRPC on port 6334.",
       "category": "Developer",
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Qdrant/icon.png"
+    },
+    {
+      "id": "rustdesk",
+      "compose": "apps/rustdesk/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/RustDesk/docker-compose.yml",
+      "title": "RustDesk",
+      "tagline": "Your own RustDesk server with a web console, accounts, an address book on every client and devices that can change their ID.",
+      "description": "RustDesk is an open-source remote desktop for Windows, macOS, Linux, Android and iOS. This server adds a web console, user accounts, a shared address book and a web client to the ID server and the relay.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/RustDesk/icon.png"
     },
     {
       "id": "rustfs",
@@ -717,6 +1254,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/SeaweedFS/icon.png"
     },
     {
+      "id": "securo",
+      "compose": "apps/securo/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Securo/docker-compose.yml",
+      "title": "Securo",
+      "tagline": "The Securo finance manager with its worker and scheduler in one container, on your own PostgreSQL and Redis or on built-in ones.",
+      "description": "Securo is a self-hosted personal finance manager: accounts, transactions, budgets, goals, assets and reports, with imports from OFX, QIF, CAMT and CSV and optional bank sync for European, US and Brazilian banks. Upstream runs it as six containers; this image puts the official backend and web app, the Celery worker and the scheduler into one.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Securo/icon.png"
+    },
+    {
       "id": "silo",
       "compose": "apps/silo/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -726,6 +1274,17 @@
       "description": "MinIO, still maintained: PGSTY's fork of the open-source server, with the full web console. It reads an existing MinIO data folder as it is.",
       "category": "Others",
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Silo/icon.png"
+    },
+    {
+      "id": "soundcraft",
+      "compose": "apps/soundcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/SoundCraft/docker-compose.yml",
+      "title": "SoundCraft",
+      "tagline": "SoundCraft on a Selkies web desktop, a multitrack audio workstation whose sound plays in the browser.",
+      "description": "SoundCraft, multitrack audio recording and mixing in the spirit of Pro Tools, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/SoundCraft/icon.png"
     },
     {
       "id": "standardnotes-webui",
@@ -739,6 +1298,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/StandardNotes-WebUI/icon.png"
     },
     {
+      "id": "stellarium",
+      "compose": "apps/stellarium/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/Stellarium/docker-compose.yml",
+      "title": "Stellarium",
+      "tagline": "The Stellarium planetarium in your browser on a fast Selkies web desktop: pan the sky, zoom a nebula, scrub through time, no VNC client.",
+      "description": "Stellarium, the free, open-source desktop planetarium, on a Selkies web desktop. Explore a photorealistic real-time sky in your browser: no VNC client, no local install. There is no maintained browser-desktop build of the actual Stellarium application (\"Stellarium Web\" is a separate, much lighter reimplementation), so this fills a genuine gap: a modern Selkies (WebRTC) build of the real thing for amd64 and arm64.",
+      "category": "Others",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/Stellarium/icon.png"
+    },
+    {
       "id": "trickwork",
       "compose": "apps/trickwork/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -750,6 +1320,17 @@
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/TrickWork/icon.png"
     },
     {
+      "id": "vectorcraft",
+      "compose": "apps/vectorcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/VectorCraft/docker-compose.yml",
+      "title": "VectorCraft",
+      "tagline": "VectorCraft on a Selkies web desktop: vector illustration with paths and type, SVG and PDF in and out.",
+      "description": "VectorCraft, vector illustration in the spirit of Illustrator, SVG and PDF in and out, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Media",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/VectorCraft/icon.png"
+    },
+    {
       "id": "versitygw",
       "compose": "apps/versitygw/docker-compose.yml",
       "repository": "https://github.com/junkerderprovinz/zimaos-apps",
@@ -759,6 +1340,17 @@
       "description": "Puts an S3 API in front of a folder you already have. Point it at a share and every file in it is an S3 object, readable over S3 and over SMB or NFS at the same time - no import, no second copy, no migration. Unlike an object store such as Garage or SeaweedFS, this one brings no storage of its own: your array stays the storage, and the bucket is a directory.",
       "category": "Others",
       "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/VersityGW/icon.png"
+    },
+    {
+      "id": "wordcraft",
+      "compose": "apps/wordcraft/docker-compose.yml",
+      "repository": "https://github.com/junkerderprovinz/zimaos-apps",
+      "source": "Apps/WordCraft/docker-compose.yml",
+      "title": "WordCraft",
+      "tagline": "WordCraft on a Selkies web desktop, a word processor in the browser that opens and saves Word documents.",
+      "description": "WordCraft, a word processor that opens and saves Word .docx documents, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.",
+      "category": "Productivity",
+      "icon": "https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@9199982682a0fee9c14746eae7204dbb256300b6/Apps/WordCraft/icon.png"
     },
     {
       "id": "couchdb",

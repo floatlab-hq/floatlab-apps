@@ -11,6 +11,15 @@ services:
             USE_UNAUTHORIZED_STORAGE: "true"
             WOPI_ENABLED: "true"
         image: ghcr.io/junkerderprovinz/euro-office:latest
+        labels:
+            glance.description: Edit office documents in the browser
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/euro-office/icon.png?v=3
+            glance.name: Euro-Office
+            homepage.description: Edit office documents in the browser
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/euro-office/icon.png?v=3
+            homepage.name: Euro-Office
         ports:
             - 9900:80
             - 9943:443

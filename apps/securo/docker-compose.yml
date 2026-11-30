@@ -1,0 +1,60 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/Securo/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: securo
+services:
+    securo:
+        environment:
+            BUILTIN_POSTGRES: "true"
+            BUILTIN_REDIS: "true"
+            LOCAL_AUTH_ENABLED: "true"
+            OIDC_ENABLED: "false"
+            OIDC_PROVIDER_NAME: OIDC
+            PGID: $PGID
+            POSTGRES_DB: securo
+            POSTGRES_PORT: "5432"
+            POSTGRES_USER: postgres
+            PUID: $PUID
+            REDIS_DB: "0"
+            REDIS_PORT: "6379"
+            REGISTRATION_ENABLED: "true"
+            SIMPLEFIN_API_URL: https://beta-bridge.simplefin.org
+            SIMPLEFIN_ENABLED: "false"
+            TRUSTED_PROXY_HOPS: "1"
+        image: junkerderprovinz/securo:latest
+        labels:
+            glance.description: Personal finance manager
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/securo/icon.png
+            glance.name: Securo
+            homepage.description: Personal finance manager
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/securo/icon.png
+            homepage.name: Securo
+        ports:
+            - 3000:8080
+        restart: unless-stopped
+        volumes:
+            - ./securo-data:/data
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: 'Securo is a self-hosted personal finance manager: accounts, transactions, budgets, goals, assets and reports, with imports from OFX, QIF, CAMT and CSV and optional bank sync for European, US and Brazilian banks. Upstream runs it as six containers; this image puts the official backend and web app, the Celery worker and the scheduler into one.'
+    developer: Junker der Provinz
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/Securo/icon.png
+    id: com.junkerderprovinz.securo
+    index: /
+    main: securo
+    port_map: "3000"
+    repo: https://github.com/junkerderprovinz/securo
+    scheme: http
+    support: https://github.com/junkerderprovinz/securo/issues
+    tagline:
+        en_US: The Securo finance manager with its worker and scheduler in one container, on your own PostgreSQL and Redis or on built-in ones.
+    title:
+        en_US: Securo
+    version: 1.1.1

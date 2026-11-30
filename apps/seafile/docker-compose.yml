@@ -20,6 +20,15 @@ services:
             SEAFILE_SERVER_HOSTNAME: ""
             SEAFILE_SERVER_PROTOCOL: http
         image: junkerderprovinz/seafile:latest
+        labels:
+            glance.description: File sync and share
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seafile/icon.png
+            glance.name: Seafile
+            homepage.description: File sync and share
+            homepage.group: Cloud
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seafile/icon.png
+            homepage.name: Seafile
         ports:
             - 8000:80
         restart: unless-stopped

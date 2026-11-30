@@ -5,6 +5,15 @@ name: seaweedfs
 services:
     seaweedfs:
         image: chrislusf/seaweedfs:latest
+        labels:
+            glance.description: S3-compatible object store
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seaweedfs/icon.png?v=2
+            glance.name: SeaweedFS
+            homepage.description: S3-compatible object store
+            homepage.group: Backup
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/seaweedfs/icon.png?v=2
+            homepage.name: SeaweedFS
         ports:
             - 8333:8333
             - 23646:23646

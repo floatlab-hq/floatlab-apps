@@ -7,6 +7,15 @@ services:
         environment:
             PORT: "3210"
         image: ghcr.io/junkerderprovinz/trickwork:latest
+        labels:
+            glance.description: Turns images into ASCII art
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/trickwork/icon.png?v=5
+            glance.name: TrickWork
+            homepage.description: Turns images into ASCII art
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/trickwork/icon.png?v=5
+            homepage.name: TrickWork
         ports:
             - 3210:3210
         restart: unless-stopped

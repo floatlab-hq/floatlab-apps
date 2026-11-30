@@ -7,6 +7,15 @@ services:
         environment:
             UMASK: "022"
         image: junkerderprovinz/knightloader:latest
+        labels:
+            glance.description: Download manager for hosters, torrents and Usenet
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/knightloader/icon.png?v=4
+            glance.name: KnightLoader
+            homepage.description: Download manager for hosters, torrents and Usenet
+            homepage.group: Downloads
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/knightloader/icon.png?v=4
+            homepage.name: KnightLoader
         ports:
             - 8749:8749
         restart: unless-stopped

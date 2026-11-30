@@ -5,6 +5,15 @@ name: standardnotes-webui
 services:
     standardnotes-webui:
         image: standardnotes/web:latest
+        labels:
+            glance.description: Web client for encrypted notes
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/standardnotes-webui/icon.png
+            glance.name: Standard Notes
+            homepage.description: Web client for encrypted notes
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/standardnotes-webui/icon.png
+            homepage.name: Standard Notes
         ports:
             - 3001:80
         restart: unless-stopped

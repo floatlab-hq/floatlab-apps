@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/VectorCraft/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: vectorcraft
+services:
+    vectorcraft:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/vectorcraft:latest
+        labels:
+            glance.description: Vector illustration with SVG and PDF
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/vectorcraft/icon.png
+            glance.name: VectorCraft
+            homepage.description: Vector illustration with SVG and PDF
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/vectorcraft/icon.png
+            homepage.name: VectorCraft
+        ports:
+            - 32161:3001
+            - 32160:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./vectorcraft-config:/config
+            - ./vectorcraft-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: VectorCraft, vector illustration in the spirit of Illustrator, SVG and PDF in and out, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.
+    developer: ArtCraft team
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/VectorCraft/icon.png
+    id: com.junkerderprovinz.vectorcraft
+    index: /
+    main: vectorcraft
+    port_map: "32161"
+    repo: https://github.com/junkerderprovinz/artcraft-apps
+    scheme: https
+    support: https://github.com/junkerderprovinz/artcraft-apps/issues
+    tagline:
+        en_US: 'VectorCraft on a Selkies web desktop: vector illustration with paths and type, SVG and PDF in and out.'
+    title:
+        en_US: VectorCraft
+    version: 1.1.2

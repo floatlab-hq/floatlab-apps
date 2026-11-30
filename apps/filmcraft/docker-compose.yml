@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/FilmCraft/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: filmcraft
+services:
+    filmcraft:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/filmcraft:latest
+        labels:
+            glance.description: Video editor in the browser
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/filmcraft/icon.png
+            glance.name: FilmCraft
+            homepage.description: Video editor in the browser
+            homepage.group: Media
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/filmcraft/icon.png
+            homepage.name: FilmCraft
+        ports:
+            - 32051:3001
+            - 32050:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./filmcraft-config:/config
+            - ./filmcraft-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: FilmCraft, a nonlinear video editor in the spirit of Premiere Pro, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.
+    developer: ArtCraft team
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/FilmCraft/icon.png
+    id: com.junkerderprovinz.filmcraft
+    index: /
+    main: filmcraft
+    port_map: "32051"
+    repo: https://github.com/junkerderprovinz/artcraft-apps
+    scheme: https
+    support: https://github.com/junkerderprovinz/artcraft-apps/issues
+    tagline:
+        en_US: FilmCraft on a Selkies web desktop, a nonlinear video editor that cuts the footage on your array from any browser.
+    title:
+        en_US: FilmCraft
+    version: 1.1.2

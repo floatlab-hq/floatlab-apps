@@ -8,6 +8,15 @@ services:
             QDRANT__SERVICE__API_KEY: casaos
             QDRANT__TELEMETRY_DISABLED: "true"
         image: qdrant/qdrant:latest
+        labels:
+            glance.description: Vector database for semantic search
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/qdrant/icon.png
+            glance.name: Qdrant
+            homepage.description: Vector database for semantic search
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/qdrant/icon.png
+            homepage.name: Qdrant
         ports:
             - 6333:6333
             - 6334:6334

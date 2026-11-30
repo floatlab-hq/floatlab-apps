@@ -10,6 +10,15 @@ services:
             RUSTFS_OBS_LOGGER_LEVEL: warn
             RUSTFS_SECRET_KEY: casaos
         image: rustfs/rustfs:latest
+        labels:
+            glance.description: S3 object store written in Rust
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/rustfs/icon.png
+            glance.name: RustFS
+            homepage.description: S3 object store written in Rust
+            homepage.group: Backup
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/rustfs/icon.png
+            homepage.name: RustFS
         ports:
             - 9000:9000
             - 9001:9001

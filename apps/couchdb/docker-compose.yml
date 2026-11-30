@@ -8,6 +8,15 @@ services:
             COUCHDB_PASSWORD: casaos
             COUCHDB_USER: admin
         image: couchdb:latest
+        labels:
+            glance.description: Document database over HTTP and JSON
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/couchdb/icon.png?v=2
+            glance.name: CouchDB
+            homepage.description: Document database over HTTP and JSON
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/couchdb/icon.png?v=2
+            homepage.name: CouchDB
         ports:
             - 5984:5984
         restart: unless-stopped

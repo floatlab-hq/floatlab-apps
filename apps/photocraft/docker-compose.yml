@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/PhotoCraft/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: photocraft
+services:
+    photocraft:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/photocraft:latest
+        labels:
+            glance.description: Layered photo editor in the browser
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/photocraft/icon.png
+            glance.name: PhotoCraft
+            homepage.description: Layered photo editor in the browser
+            homepage.group: Media
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/photocraft/icon.png
+            homepage.name: PhotoCraft
+        ports:
+            - 32121:3001
+            - 32120:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./photocraft-config:/config
+            - ./photocraft-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: PhotoCraft, a layered photo editor that opens PSD, Krita and Affinity files, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.
+    developer: ArtCraft team
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/PhotoCraft/icon.png
+    id: com.junkerderprovinz.photocraft
+    index: /
+    main: photocraft
+    port_map: "32121"
+    repo: https://github.com/junkerderprovinz/artcraft-apps
+    scheme: https
+    support: https://github.com/junkerderprovinz/artcraft-apps/issues
+    tagline:
+        en_US: 'PhotoCraft on a Selkies web desktop: a layered photo editor in the browser that opens PSD, Krita and Affinity files.'
+    title:
+        en_US: PhotoCraft
+    version: 1.1.2

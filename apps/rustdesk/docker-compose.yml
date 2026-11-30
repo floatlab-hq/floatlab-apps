@@ -1,0 +1,62 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/RustDesk/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: rustdesk
+services:
+    rustdesk:
+        environment:
+            ENCRYPTED_ONLY: "1"
+            MUST_LOGIN: "N"
+            RELAY: ""
+            RUSTDESK_API_LANG: en
+            RUSTDESK_API_RUSTDESK_API_SERVER: ""
+            RUSTDESK_API_RUSTDESK_ID_SERVER: ""
+            RUSTDESK_API_RUSTDESK_RELAY_SERVER: ""
+            TZ: $TZ
+        image: junkerderprovinz/rustdesk:latest
+        labels:
+            glance.description: Remote desktop server with a web console
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/rustdesk/icon.png?v=2
+            glance.name: RustDesk
+            homepage.description: Remote desktop server with a web console
+            homepage.group: Network
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/rustdesk/icon.png?v=2
+            homepage.name: RustDesk
+        ports:
+            - 21114:21114
+            - 21115:21115
+            - 21116:21116
+            - 21116:21116/udp
+            - 21117:21117
+            - 21118:21118
+            - 21119:21119
+        restart: unless-stopped
+        volumes:
+            - ./rustdesk-data:/data
+            - ./rustdesk-data-2:/app/data
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: RustDesk is an open-source remote desktop for Windows, macOS, Linux, Android and iOS. This server adds a web console, user accounts, a shared address book and a web client to the ID server and the relay.
+    developer: RustDesk
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/RustDesk/icon.png
+    id: com.junkerderprovinz.rustdesk
+    index: /_admin/
+    main: rustdesk
+    port_map: "21114"
+    repo: https://github.com/junkerderprovinz/rustdesk
+    scheme: http
+    support: https://github.com/junkerderprovinz/rustdesk/issues
+    tagline:
+        en_US: Your own RustDesk server with a web console, accounts, an address book on every client and devices that can change their ID.
+    tips:
+        before_install:
+            en_US: Set RELAY, RUSTDESK_API_RUSTDESK_ID_SERVER, RUSTDESK_API_RUSTDESK_RELAY_SERVER, RUSTDESK_API_RUSTDESK_API_SERVER under Custom Installation before the first start.
+    title:
+        en_US: RustDesk
+    version: 1.0.4

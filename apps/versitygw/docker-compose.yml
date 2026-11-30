@@ -18,6 +18,15 @@ services:
             VGW_WEBUI_NO_TLS: "true"
             VGW_WEBUI_PORT: :7071
         image: versity/versitygw:latest
+        labels:
+            glance.description: S3 API in front of an existing share
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/versitygw/icon.png
+            glance.name: VersityGW
+            homepage.description: S3 API in front of an existing share
+            homepage.group: Backup
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/versitygw/icon.png
+            homepage.name: VersityGW
         ports:
             - 7070:7070
             - 7071:7071

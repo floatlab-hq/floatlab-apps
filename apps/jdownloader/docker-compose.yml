@@ -1,0 +1,54 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/JDownloader/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: jdownloader
+services:
+    jdownloader:
+        environment:
+            JD_ENABLE_BROWSER: auto
+            JD_SELFUPDATE: "true"
+            JD_THEME: jd-highlighter-dark
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/jdownloader:latest
+        labels:
+            glance.description: Download manager on a web desktop
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/jdownloader/icon.png
+            glance.name: JDownloader
+            homepage.description: Download manager on a web desktop
+            homepage.group: Downloads
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/jdownloader/icon.png
+            homepage.name: JDownloader
+        ports:
+            - 32080:3000
+            - 32081:3001
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./jdownloader-config:/config
+            - ./jdownloader-downloads:/downloads
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Media
+    description:
+        en_US: JDownloader 2 with a dark mode GUI and full clipboard support out of the box. The download list, link grabber and settings are all dark, and everything runs on a hardware-accelerated Selkies web desktop. It looks like this from the first start, without tweaking or add-ons.
+    developer: AppWork
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/JDownloader/icon.png
+    id: com.junkerderprovinz.jdownloader
+    index: /
+    main: jdownloader
+    port_map: "32081"
+    repo: https://github.com/junkerderprovinz/jdownloader
+    scheme: https
+    support: https://github.com/junkerderprovinz/jdownloader/issues
+    tagline:
+        en_US: JDownloader 2 with a complete, sleek dark UI out of the box, on a fast Selkies web desktop in your browser. No VNC client, no install.
+    title:
+        en_US: JDownloader
+    version: 4.9.6

@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/PrusaSlicer/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: prusaslicer
+services:
+    prusaslicer:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/prusaslicer:latest
+        labels:
+            glance.description: 3D-printing slicer in the browser
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/prusaslicer/icon.png?v=3
+            glance.name: PrusaSlicer
+            homepage.description: 3D-printing slicer in the browser
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/prusaslicer/icon.png?v=3
+            homepage.name: PrusaSlicer
+        ports:
+            - 32131:3001
+            - 32130:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./prusaslicer-config:/config
+            - ./prusaslicer-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: 'PrusaSlicer, the FDM/SLA 3D-printing slicer from Prusa Research, on a Selkies web desktop. Slice in your browser: no VNC client, no local install. LinuxServer ship OrcaSlicer and Cura on Selkies but no PrusaSlicer; the only other browser images are years-old, abandoned noVNC builds. This is a maintained, modern Selkies (WebRTC) build for amd64 and arm64.'
+    developer: Prusa Research
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/PrusaSlicer/icon.png
+    id: com.junkerderprovinz.prusaslicer
+    index: /
+    main: prusaslicer
+    port_map: "32131"
+    repo: https://github.com/junkerderprovinz/prusaslicer
+    scheme: https
+    support: https://github.com/junkerderprovinz/prusaslicer/issues
+    tagline:
+        en_US: 'The PrusaSlicer 3D-printing slicer in your browser on a fast Selkies web desktop: slice and export G-code, no VNC client (amd64 + arm64).'
+    title:
+        en_US: PrusaSlicer
+    version: 1.2.2

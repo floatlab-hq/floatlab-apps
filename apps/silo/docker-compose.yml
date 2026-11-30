@@ -9,6 +9,15 @@ services:
             MINIO_ROOT_PASSWORD: casaos1234
             MINIO_ROOT_USER: admin
         image: pgsty/silo:latest
+        labels:
+            glance.description: S3 object store with a web console
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/silo/icon.png
+            glance.name: Silo
+            homepage.description: S3 object store with a web console
+            homepage.group: Backup
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/silo/icon.png
+            homepage.name: Silo
         ports:
             - 9000:9000
             - 9001:9001

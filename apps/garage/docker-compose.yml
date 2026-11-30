@@ -1,0 +1,50 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/Garage/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: garage
+services:
+    garage:
+        environment:
+            DB_ENGINE: sqlite
+            PGID: $PGID
+            PUID: $PUID
+        image: junkerderprovinz/garage:latest
+        labels:
+            glance.description: S3-compatible object store with a web admin
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/garage/icon.png?v=3
+            glance.name: Garage
+            homepage.description: S3-compatible object store with a web admin
+            homepage.group: Backup
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/garage/icon.png?v=3
+            homepage.name: Garage
+        ports:
+            - 3900:3900
+            - 3909:3909
+            - 3902:3902
+        restart: unless-stopped
+        volumes:
+            - ./garage-data:/data
+            - ./garage-config:/config
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: Garage's S3-compatible object store and its web admin panel in one container, with the single-node layout and S3 keys created automatically.
+    developer: Deuxfleurs
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/Garage/icon.png
+    id: com.junkerderprovinz.garage
+    index: /
+    main: garage
+    port_map: "3909"
+    repo: https://github.com/junkerderprovinz/garage
+    scheme: http
+    support: https://github.com/junkerderprovinz/garage/issues
+    tagline:
+        en_US: Garage's S3-compatible object store and its web admin panel in one container, with the single-node layout and S3 keys created automatically.
+    title:
+        en_US: Garage
+    version: 1.0.2

@@ -1,0 +1,50 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/Stellarium/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: stellarium
+services:
+    stellarium:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/stellarium:latest
+        labels:
+            glance.description: Planetarium in the browser
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/stellarium/icon.png
+            glance.name: Stellarium
+            homepage.description: Planetarium in the browser
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/stellarium/icon.png
+            homepage.name: Stellarium
+        ports:
+            - 32151:3001
+            - 32150:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./stellarium-config:/config
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: 'Stellarium, the free, open-source desktop planetarium, on a Selkies web desktop. Explore a photorealistic real-time sky in your browser: no VNC client, no local install. There is no maintained browser-desktop build of the actual Stellarium application ("Stellarium Web" is a separate, much lighter reimplementation), so this fills a genuine gap: a modern Selkies (WebRTC) build of the real thing for amd64 and arm64.'
+    developer: Stellarium
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/Stellarium/icon.png
+    id: com.junkerderprovinz.stellarium
+    index: /
+    main: stellarium
+    port_map: "32151"
+    repo: https://github.com/junkerderprovinz/stellarium
+    scheme: https
+    support: https://github.com/junkerderprovinz/stellarium/issues
+    tagline:
+        en_US: 'The Stellarium planetarium in your browser on a fast Selkies web desktop: pan the sky, zoom a nebula, scrub through time, no VNC client.'
+    title:
+        en_US: Stellarium
+    version: 1.2.2

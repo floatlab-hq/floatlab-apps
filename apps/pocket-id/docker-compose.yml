@@ -1,0 +1,58 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/Pocket-ID/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: pocket-id
+services:
+    pocket-id:
+        environment:
+            ANALYTICS_DISABLED: "false"
+            APP_URL: https://id.example.com
+            AUDIT_LOG_RETENTION_DAYS: "90"
+            CLOUDFLARE_LOCATION_HEADERS: "false"
+            ENCRYPTION_KEY: ""
+            LOG_LEVEL: info
+            PGID: $PGID
+            PUID: $PUID
+            TRUST_PROXY: "false"
+            UI_CONFIG_DISABLED: "false"
+            VERSION_CHECK_DISABLED: "false"
+        image: pocketid/pocket-id:v2
+        labels:
+            glance.description: Passkey login for your apps
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/pocket-id/icon.png
+            glance.name: Pocket ID
+            homepage.description: Passkey login for your apps
+            homepage.group: Security
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/pocket-id/icon.png
+            homepage.name: Pocket ID
+        ports:
+            - 1411:1411
+        restart: unless-stopped
+        volumes:
+            - ./pocket-id-data:/app/data
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Others
+    description:
+        en_US: 'A small OpenID Connect provider that signs people in with passkeys instead of passwords. Put it in front of the apps on your server that support OIDC login, from the photo library to the dashboards, and all of them share one login: a fingerprint, a face or a security key. Nobody has a password left to reuse or leak.'
+    developer: Pocket ID
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/Pocket-ID/icon.png
+    id: com.junkerderprovinz.pocket-id
+    index: /
+    main: pocket-id
+    port_map: "1411"
+    repo: https://github.com/junkerderprovinz/unraid-apps/blob/main/pocket-id/README.md
+    scheme: http
+    support: https://github.com/junkerderprovinz/unraid-apps/issues
+    tagline:
+        en_US: Passkey login for every app on your server that speaks OpenID Connect, with users, groups and an audit log, on SQLite or PostgreSQL.
+    tips:
+        before_install:
+            en_US: 'Set APP_URL, ENCRYPTION_KEY under Custom Installation before the first start. Generate ENCRYPTION_KEY with openssl rand -base64 32 and keep a copy: without it the stored data cannot be read. Passkeys need HTTPS, so APP_URL is the address of the reverse proxy in front of Pocket ID.'
+    title:
+        en_US: Pocket-ID
+    version: 2.19.3

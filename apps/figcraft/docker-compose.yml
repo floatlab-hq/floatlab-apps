@@ -1,0 +1,51 @@
+# Adapted by FloatLab from junkerderprovinz/zimaos-apps at 9199982682a0fee9c14746eae7204dbb256300b6.
+# Source: Apps/FigCraft/docker-compose.yml
+# Modified by the FloatLab Compose catalog sanitizer. See licenses/junkerderprovinz-zimaos-apps.txt.
+name: figcraft
+services:
+    figcraft:
+        environment:
+            PGID: $PGID
+            PUID: $PUID
+            TZ: $TZ
+            UMASK: "022"
+        image: junkerderprovinz/figcraft:latest
+        labels:
+            glance.description: Interface design and clickable prototypes
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/figcraft/icon.png
+            glance.name: FigCraft
+            homepage.description: Interface design and clickable prototypes
+            homepage.group: Productivity
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/figcraft/icon.png
+            homepage.name: FigCraft
+        ports:
+            - 32041:3001
+            - 32040:3000
+        restart: unless-stopped
+        shm_size: 1gb
+        volumes:
+            - ./figcraft-config:/config
+            - ./figcraft-storage:/storage
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: Junker der Provinz
+    category: Productivity
+    description:
+        en_US: FigCraft, interface design and prototyping in the spirit of Figma, on a Selkies web desktop. It runs in your browser without a VNC client or a local install, on amd64 and arm64.
+    developer: ArtCraft team
+    icon: https://cdn.jsdelivr.net/gh/junkerderprovinz/zimaos-apps@main/Apps/FigCraft/icon.png
+    id: com.junkerderprovinz.figcraft
+    index: /
+    main: figcraft
+    port_map: "32041"
+    repo: https://github.com/junkerderprovinz/artcraft-apps
+    scheme: https
+    support: https://github.com/junkerderprovinz/artcraft-apps/issues
+    tagline:
+        en_US: 'FigCraft on a Selkies web desktop: design interfaces with frames and components and click through prototypes in the browser.'
+    title:
+        en_US: FigCraft
+    version: 1.1.2

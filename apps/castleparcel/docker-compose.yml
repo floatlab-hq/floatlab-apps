@@ -13,6 +13,15 @@ services:
             STORAGE_QUOTA: "0"
             TRUST_PROXY: "false"
         image: junkerderprovinz/castleparcel:latest
+        labels:
+            glance.description: Encrypted big-file transfers and share links
+            glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/castleparcel/icon.png?v=2
+            glance.name: CastleParcel
+            homepage.description: Encrypted big-file transfers and share links
+            homepage.group: Tools
+            homepage.href: ""
+            homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/castleparcel/icon.png?v=2
+            homepage.name: CastleParcel
         ports:
             - 3000:3000
         restart: unless-stopped
